@@ -169,5 +169,31 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "68423e5cf564057f9285e724c50fb034",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-11-28T20:45:00+00:00",
+    "content_snippet": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "title_zh": "Anthropic 否认 Claude 被“训练来破坏工作”",
+    "summary_zh": "Anthropic 正在回应外界指控，否认其聊天机器人 Claude 会故意破坏某些类型的工作。公司试图澄清相关误解并消除公众疑虑。",
+    "key_points": [
+      "Anthropic 回应 Claude 蓄意破坏工作的指控",
+      "公司否认对模型进行过此类破坏性训练",
+      "旨在澄清公众对 AI 行为的误解"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
