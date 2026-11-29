@@ -221,5 +221,103 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "acc0a84e9f07170abda116773f4125f8",
+    "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+    "url": "https://www.qbitai.com/2026/11/513767.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "zh",
+    "published": "2026-11-29T14:27:27+00:00",
+    "content_snippet": "辍学并加入AI实验室",
+    "title_zh": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+    "summary_zh": "OpenAI前首席科学家Ilya Sutskever的得意门生、o1模型核心贡献者称，AI领域发展极快，优秀学生应辍学直接加入顶尖AI实验室，否则毕业后将错失机遇。",
+    "key_points": [
+      "o1核心贡献者建议优秀学生辍学加入AI实验室",
+      "强调AI发展迅速，传统教育路径可能落后于行业需求"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "e8eb4ebd7ab0a3f32864280ef5ac1593",
+    "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+    "url": "https://www.qbitai.com/2026/11/513753.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "zh",
+    "published": "2026-11-29T14:27:14+00:00",
+    "content_snippet": "",
+    "title_zh": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+    "summary_zh": "Manifold AI的流形空间模型在机器人技能基准RoboDojo上夺冠，该模型无需复杂Agent框架，直接通过物理AI生成可操作技能，展示了物理AI的生产力潜力。",
+    "key_points": [
+      "Manifold AI流形空间模型登顶RoboDojo机器人基准",
+      "模型无需Agent框架，直接生成物理世界可执行技能"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "3f49361d7cdc5fa8ef3715cd9d33b3f9",
+    "title": "腾讯AI赛马：WorkBuddy已立",
+    "url": "https://www.qbitai.com/2026/11/513721.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-11-29T06:48:54+00:00",
+    "content_snippet": "",
+    "title_zh": "腾讯AI赛马：WorkBuddy已立",
+    "summary_zh": "腾讯内部多团队赛马开发AI产品，其中之一为AI工作助手WorkBuddy，该项目已初步成型，体现了腾讯在AI应用层面的内部竞争与布局。",
+    "key_points": [
+      "腾讯内部多团队并行开发AI产品，形成赛马机制",
+      "AI工作助手WorkBuddy项目已初步确立"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "tencent"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "82959385f1a25df4067047e6e2df8275",
+    "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+    "url": "https://www.qbitai.com/2026/11/513695.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "zh",
+    "published": "2026-11-29T06:37:47+00:00",
+    "content_snippet": "",
+    "title_zh": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+    "summary_zh": "一份自称预测精准的167页内部信曝光，声称在AI领域，除Anthropic外其他所有公司都将成为输家，该言论引发广泛讨论。",
+    "key_points": [
+      "167页内部信称只有Anthropic能在AI竞争中获胜",
+      "其他所有AI公司被视为输家，言论引发争议"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
