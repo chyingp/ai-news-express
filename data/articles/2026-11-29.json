@@ -195,5 +195,31 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "63d8a30fa173dbcf8efddeb84210a6e7",
+    "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+    "url": "https://www.qbitai.com/2026/11/513611.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-11-29T03:30:12+00:00",
+    "content_snippet": "马斯克：亟需反内鬼机制",
+    "title_zh": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+    "summary_zh": "Anthropic否认了关于其AI模型被用于“投毒”研究的指控，回应称Claude模型有时会犯错，马斯克呼吁建立反内鬼机制。",
+    "key_points": [
+      "Anthropic否认了AI模型被恶意利用的指控",
+      "官方回应称Claude模型如同人类一样偶尔会出错",
+      "马斯克评论称行业亟需更强大的防内鬼机制"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
