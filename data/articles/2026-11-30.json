@@ -71,5 +71,361 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "f8346b1ef3e4ade61a2e2a0ad64c820a",
+    "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+    "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-11-30T14:40:03+00:00",
+    "content_snippet": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+    "title_zh": "OpenAI 指控苹果试图压制其硬件野心",
+    "summary_zh": "前AI合作伙伴OpenAI与苹果因即将在硬件领域展开竞争而相互指责，双方关系日趋紧张。",
+    "key_points": [
+      "OpenAI与苹果从合作伙伴变为竞争对手。",
+      "双方正就未来的AI硬件业务展开公开交锋。"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "4653c68c6e6308fe56826b7a0b8cbf1c",
+    "title": "This startup uses AI to predict building and bridge collapses from space",
+    "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-11-30T14:23:06+00:00",
+    "content_snippet": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+    "title_zh": "初创公司利用AI从太空预测建筑和桥梁坍塌",
+    "summary_zh": "Caelus Space公司利用人工智能和卫星图像来检测建筑物和桥梁的微小结构位移，以预防灾难性坍塌。",
+    "key_points": [
+      "Caelus Space结合AI与卫星图像监测基础设施结构变化。",
+      "该技术旨在提前预警建筑和桥梁的潜在坍塌风险。"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "ef1e405a4f6bff269a6512b56b7985e4",
+    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "融资收购",
+    "language": "en",
+    "published": "2026-11-30T14:11:43+00:00",
+    "content_snippet": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
+    "title_zh": "下一代CPU初创公司Nuvacore估值达22亿美元",
+    "summary_zh": "成立仅八个月的CPU初创公司Nuvacore在由Coatue领投的A轮融资中筹得2亿美元，估值迅速攀升至22亿美元。",
+    "key_points": [
+      "Nuvacore八个月内估值达22亿美元。",
+      "公司获得2亿美元A轮融资，由Coatue领投。"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "22d6234e35c9c5ff146892dbcd106a93",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "source": "Hugging Face Blog",
+    "source_zh": "Hugging Face 博客",
+    "source_type": "rss",
+    "category": "开源项目",
+    "language": "en",
+    "published": "2026-11-30T13:56:10+00:00",
+    "content_snippet": "",
+    "title_zh": "AutoFA：迈向定向AI改进",
+    "summary_zh": "Hugging Face博客介绍了英伟达的AutoFA项目，旨在通过自动化方法实现定向的人工智能模型改进。",
+    "key_points": [
+      "英伟达推出AutoFA，用于自动化定向AI模型改进。",
+      "该项目通过Hugging Face平台发布并介绍。"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "60279c4a7523649c54c0d5df5b80899f",
+    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-11-30T13:47:50+00:00",
+    "content_snippet": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word [&#8230;]",
+    "title_zh": "亚马逊推出AI原生办公应用，挑战微软和谷歌",
+    "summary_zh": "亚马逊AWS为其AI工作空间服务推出了Docs、Sheets和Slides等原生AI办公应用，直接与微软365和谷歌Workspace展开竞争。",
+    "key_points": [
+      "亚马逊发布Quick Docs、Sheets、Slides等AI办公应用。",
+      "新应用旨在挑战微软365和谷歌Workspace的市场地位。"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "amazon"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "11cdf4b9390b2e068318008cae93f41c",
+    "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+    "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-11-30T13:14:30+00:00",
+    "content_snippet": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, [&#8230;]",
+    "title_zh": "亚马逊推出AI办公应用挑战微软和谷歌",
+    "summary_zh": "亚马逊推出由AI驱动的Quick Docs、Sheets和Slides办公套件，作为其最新举措以挑战微软365和谷歌Workspace。",
+    "key_points": [
+      "亚马逊发布AI驱动的文档、表格和幻灯片办公套件。",
+      "此举旨在与微软及谷歌的生产力工具直接竞争。"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "amazon"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "0c619dc6d2d9748891ac4ce6e42b2c06",
+    "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+    "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-11-30T13:10:00+00:00",
+    "content_snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter&#8230;",
+    "title_zh": "今日下载：AI的预测革命与星链的伊朗争议",
+    "summary_zh": "本期MIT科技评论简报涉及新书《预测革命：AI与科学的未来》节选，探讨AI如何从人类学习以及人类如何反过来向AI学习。",
+    "key_points": [
+      "新书探讨AI如何改变科学研究。",
+      "提出人类如何从AI学习中获益的思考。"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "bfff920f04f8ea47b092e98454c724d5",
+    "title": "Greater Zurich: A frontier lab for physical AI",
+    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "融资收购",
+    "language": "en",
+    "published": "2026-11-30T13:00:00+00:00",
+    "content_snippet": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;",
+    "title_zh": "大苏黎世区：物理AI的前沿实验室",
+    "summary_zh": "苏黎世初创公司Enact Intelligence获得Yann LeCun等AI领袖支持的3000万美元种子轮融资，致力于赋予机器人触觉感知能力。",
+    "key_points": [
+      "Enact Intelligence获3000万美元融资研发机器人触觉。",
+      "投资方包括Yann LeCun和Mistral CEO等AI领域先驱。"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "4dbaa81598a4706ce22b3811792e19d2",
+    "title": "Edge AI in wonderland",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "source": "Hugging Face Blog",
+    "source_zh": "Hugging Face 博客",
+    "source_type": "rss",
+    "category": "技术教程",
+    "language": "en",
+    "published": "2026-11-30T11:16:32+00:00",
+    "content_snippet": "",
+    "title_zh": "边缘AI奇境漫游",
+    "summary_zh": "Hugging Face博客上发布了一篇由Arm提供的关于边缘AI技术现状与未来发展的探讨性文章。",
+    "key_points": [
+      "文章探讨边缘AI的技术进展和应用前景。",
+      "内容由Arm公司在Hugging Face平台上发布。"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "4a3bdb0d97b32a280b4735d00c010689",
+    "title": "AI learns from us. How can we learn from AI?",
+    "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-11-30T10:00:00+00:00",
+    "content_snippet": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores&#8230;",
+    "title_zh": "AI向我们学习，我们如何向AI学习？",
+    "summary_zh": "文章探讨了AI如何从根本上改变科学，并基于新书《预测革命》提出人类应如何从AI的学习方式中获得启示。",
+    "key_points": [
+      "探讨AI对科学研究方法的根本性改变。",
+      "思考人类如何借鉴AI的学习模式。"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "297bd97b89f7feb811727b96d363a5da",
+    "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+    "url": "https://www.qbitai.com/2026/11/513915.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-11-30T08:37:57+00:00",
+    "content_snippet": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
+    "title_zh": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+    "summary_zh": "百川智能与国家超算济南中心合作，为山东省省级医疗人工智能公共服务平台提供核心循证底座模型，覆盖全省各级医疗机构，推动医疗健康数智化升级。",
+    "key_points": [
+      "百川智能提供核心模型，支持山东省级医疗AI平台",
+      "平台覆盖全省各级医疗卫生机构，提升数智化水平",
+      "合作聚焦医疗循证底座，加速AI在健康领域落地"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "24dd20a8b5bb178eb15c40d9489cc83c",
+    "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
+    "url": "https://www.qbitai.com/2026/11/513878.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "zh",
+    "published": "2026-11-30T07:57:12+00:00",
+    "content_snippet": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
+    "title_zh": "从“万物智行”迈向“智生万身”！2027中国AIoT产业年会探索AIoT 3.0破局新路径",
+    "summary_zh": "2027中国AIoT产业年会在深圳举行，探讨AIoT 3.0发展新方向，从万物智行迈向智生万身，聚焦人工智能物联网产业破局路径与创新趋势。",
+    "key_points": [
+      "年会总结AIoT行业进展，展望3.0时代新路径",
+      "议题从万物智行升级至智生万身，聚焦产业破局"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "bfd403ba7a274e1cb6b71ad9ac72fb88",
+    "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
+    "url": "https://www.qbitai.com/2026/11/513872.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-11-30T07:03:30+00:00",
+    "content_snippet": "加速布局国产化推理服务新赛道",
+    "title_zh": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
+    "summary_zh": "中国电信天翼云与无问芯穹成立合资公司，推出国产推理引擎，旨在加速布局国产化推理服务，夯实国产AI算力基础设施。",
+    "key_points": [
+      "天翼云与无问芯穹成立合资公司，发力国产AI推理",
+      "新公司揭牌，加速国产推理引擎服务布局"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "1366a5356df5d4723fd83c52df13be67",
+    "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+    "url": "https://www.qbitai.com/2026/11/513865.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-11-30T06:34:16+00:00",
+    "content_snippet": "无须传统仿真器或真机，练好后直接部署",
+    "title_zh": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+    "summary_zh": "物原科技发布物理世界模拟器TensorOrbit，号称10秒生成AI训练场，无需传统仿真或真机即可实现自主进化训练，推动物理智能规模化发展。",
+    "key_points": [
+      "物原科技发布模拟器TensorOrbit，10秒生成训练场景",
+      "无需仿真器或真机，支持AI自主进化直接部署"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "090548ae0923f2888e38d72f9198de84",
+    "title": "马斯克围观“Claude攻破RSA”，反转了",
+    "url": "https://www.qbitai.com/2026/11/513838.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "zh",
+    "published": "2026-11-30T06:06:27+00:00",
+    "content_snippet": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
+    "title_zh": "马斯克围观“Claude攻破RSA”，反转了",
+    "summary_zh": "马斯克关注Claude模型看似攻破RSA-2048加密的事件，引发500万围观，随后出现反转，被指可能又是一次误导性演示。",
+    "key_points": [
+      "Claude模型被传攻破RSA-2048加密，马斯克关注",
+      "事件出现反转，被质疑为误导性演示"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
