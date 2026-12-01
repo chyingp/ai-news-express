@@ -1,0 +1,570 @@
+[
+  {
+    "id": "b4efd43d1264070b2daab6418fa5449b",
+    "title": "Anthropic says its AI hasn’t broken current encryption standards",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业动态",
+    "language": "en",
+    "published": "2026-11-30T23:06:28+00:00",
+    "content_snippet": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including [&#8230;]",
+    "title_zh": "Anthropic称其AI尚未攻破当前加密标准",
+    "summary_zh": "Anthropic工程师发布密码学事件审查小组链接引发猜测，但公司澄清其AI模型并未破解现有加密标准，平息了外界对AI安全威胁的恐慌。",
+    "key_points": [
+      "Anthropic工程师发布神秘密码学审查小组链接引发猜测",
+      "公司澄清AI未破解当前加密标准，平息安全恐慌"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "b3f84be7b68d31cac475997fc2364886",
+    "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+    "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-11-30T22:19:21+00:00",
+    "content_snippet": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+    "title_zh": "Valve因AI垃圾内容泛滥取消Steam新品节",
+    "summary_zh": "由于AI辅助生成的游戏演示数量激增，Valve的审核流程不堪重负，宣布取消原定二月的Steam Next Fest活动。",
+    "key_points": [
+      "AI辅助生成的游戏演示数量大幅增加",
+      "Valve因审核能力不足取消Steam Next Fest"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "300a732e22914ea60023ae8ddbea3443",
+    "title": "China’s new export rules may block US access to robotics hardware",
+    "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-11-30T22:07:30+00:00",
+    "content_snippet": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+    "title_zh": "中国新出口管制规则或阻碍美国获取机器人硬件",
+    "summary_zh": "中国最新的出口管制规则可能切断美国公司对关键机器人硬件的获取，特斯拉等企业仍深度依赖中国机器人供应链。",
+    "key_points": [
+      "中国新出口规则可能限制机器人硬件对美出口",
+      "特斯拉等美国公司高度依赖中国机器人供应链"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "e4f462a8bf15453b5d3f83013c86bc32",
+    "title": "Apple launches its first (RED) products in three years",
+    "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-11-30T21:27:12+00:00",
+    "content_snippet": "(RED) Apple products return for World AIDS day.",
+    "title_zh": "苹果三年来首次推出红色慈善产品",
+    "summary_zh": "为迎接世界艾滋病日，苹果时隔三年再次发布Product系列慈善版本产品，以此支持抗击艾滋病相关项目。",
+    "key_points": [
+      "苹果为世界艾滋病日推出新款产品",
+      "这是苹果时隔三年首次更新产品系列"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "c6ad67448680284de5da86843c17280e",
+    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-11-30T21:17:40+00:00",
+    "content_snippet": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+    "title_zh": "OpenAI响应Anthropic放缓AI步伐呼吁但缺乏细节",
+    "summary_zh": "在Anthropic提出立法管制AI发展后，OpenAI的Sam Altman等人也呼吁限制超级智能，但未提及政府角色或具体执行方案。",
+    "key_points": [
+      "OpenAI高层响应呼吁限制超级智能发展",
+      "缺乏政府监管角色和具体执行细节"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai",
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "0b7d301be1d87fd28df31391872db5d7",
+    "title": "The College Board says SAT test taker data was breached with help from AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业动态",
+    "language": "en",
+    "published": "2026-11-30T20:32:52+00:00",
+    "content_snippet": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to [&#8230;]",
+    "title_zh": "美国大学理事会称SAT考生数据遭AI辅助攻击泄露",
+    "summary_zh": "美国大学理事会披露数据泄露事件，攻击者利用复杂的AI工具窃取了SAT和AP考试学生及专业人士的姓名和邮箱。",
+    "key_points": [
+      "攻击者使用先进AI工具实施数据泄露",
+      "泄露信息涉及SAT和AP考试相关人员姓名和邮箱"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "73ffbd7264b7bfb921950e76a3d5bc3c",
+    "title": "Amazon takes another shot at productivity software, this time with AI agents",
+    "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-11-30T20:13:36+00:00",
+    "content_snippet": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+    "title_zh": "亚马逊借力AI代理再次进军办公软件市场",
+    "summary_zh": "亚马逊推出内置AI代理的生产力软件，该代理可在文档、表格和演示文稿中提供编辑和评论功能，意图挑战现有办公生态。",
+    "key_points": [
+      "亚马逊发布新生产力软件，内置AI代理功能",
+      "AI代理可以处理文档、电子表格和演示文稿"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "amazon"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "acd6906d6a9a6a9f707440c2b8e77d87",
+    "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+    "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "en",
+    "published": "2026-11-30T20:09:28+00:00",
+    "content_snippet": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+    "title_zh": "OpenAI最新模型破解历史谜团引发未来警告",
+    "summary_zh": "OpenAI最新模型成功识别出匿名素描本的创作者，展示了强大推理能力的同时，也引发了对AI未来应用边界的担忧。",
+    "key_points": [
+      "OpenAI模型成功破解19世纪匿名素描本身份谜团",
+      "模型强大能力引发对未来应用风险的新警告"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "958f91cc41231cebf34dacbcda7cd162",
+    "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
+    "url": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-11-30T19:38:05+00:00",
+    "content_snippet": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
+    "title_zh": "特朗普任下FCC主席无视法院胜诉誓言继续惩罚电视台",
+    "summary_zh": "尽管ABC在诉讼中获胜，特朗普时期的FCC主席声称将继续从多个方面对广播电视台采取惩罚措施，显示其强硬监管立场。",
+    "key_points": [
+      "FCC主席无视ABC胜诉，将继续处罚电视台",
+      "监管方计划在数十个不同战线上对广播公司采取行动"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "0927d120ba82b71791a9f94e39650c59",
+    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业动态",
+    "language": "en",
+    "published": "2026-11-30T19:14:07+00:00",
+    "content_snippet": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [&#8230;]",
+    "title_zh": "OpenAI反诉苹果窃取商业机密",
+    "summary_zh": "继苹果起诉OpenAI后，OpenAI也提起反诉，声称苹果通过招聘前员工非法获取了其机密信息，同时还指控苹果妨碍竞争。",
+    "key_points": [
+      "OpenAI反诉苹果通过前员工窃取商业机密",
+      "OpenAI还指控苹果存在妨碍竞争行为"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "b497e1c3481289160495156fb5e97977",
+    "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+    "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-11-30T18:28:09+00:00",
+    "content_snippet": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
+    "title_zh": "英伟达面临国会质询，被要求公布特朗普通话记录",
+    "summary_zh": "英伟达CEO黄仁勋即将面对美国国会议员的质询，焦点包括该公司涉嫌为自身利益损害美国利益、与中国相关的间谍活动以及超速芯片问题。",
+    "key_points": [
+      "议员怀疑英伟达为商业利益损害了美国利益",
+      "黄仁勋将就中国间谍活动和超速芯片问题接受质询",
+      "英伟达被要求公布与特朗普的通话记录"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "da7d7209858f2557954defc05d4a4655",
+    "title": "AI has helped crack the No. 1 problem in math. What now?",
+    "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-11-30T18:19:07+00:00",
+    "content_snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;",
+    "title_zh": "AI 破解了数学界的头号难题，下一步是什么？",
+    "summary_zh": "菲尔兹奖得主蒂莫西·高尔斯在英国议会会议上表示，人工智能已在帮助破解数学领域最困难的问题，引发了关于数学研究未来的讨论。",
+    "key_points": [
+      "AI 在解决数学领域最困难问题上取得帮助性突破",
+      "数学界开始探讨 AI 时代数学研究的未来方向",
+      "菲尔兹奖得主高尔斯分享了对 AI 影响数学的看法"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "9f6621ea5066ce494651e99af155ce59",
+    "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+    "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-11-30T17:22:08+00:00",
+    "content_snippet": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+    "title_zh": "Anthropic 因安全担忧推迟 AI 模型训练",
+    "summary_zh": "出于对安全性和 AI“自我改进”能力的担忧，Anthropic 宣布推迟下一代 AI 模型的预训练，并设立14天观察期作为“速度限制”。",
+    "key_points": [
+      "因安全和自我改进担忧，推迟下一代模型预训练",
+      "新增14天等待期以限制 AI 自我改进速度",
+      "此举凸显 AI 前沿实验室对安全问题的重视"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "24b907e80d483be9e89ce383b8e090b4",
+    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-11-30T17:00:00+00:00",
+    "content_snippet": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+    "title_zh": "AI 驱动化学发现，指向“外星科学”新方向",
+    "summary_zh": "谷歌与 Molecule.one 利用 AI 发现了一种具有商业价值的全新化学反应，展示了自动化实验室在颠覆药物发现和材料科学等领域的巨大潜力。",
+    "key_points": [
+      "AI 发现了一种具备商业价值的新化学反应",
+      "该成果展示了自动化实验室的变革潜力",
+      "技术有望颠覆药物发现和材料科学等领域"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "f3d15cb1efc4a0b5f6b7c7204ac33e7e",
+    "title": "Google backtracks on controversial AI training policy",
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-11-30T16:44:41+00:00",
+    "content_snippet": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+    "title_zh": "谷歌在争议性的 AI 训练政策上态度逆转",
+    "summary_zh": "在消费者权益组织批评和律师事务所对其 AI 训练实践展开调查后，谷歌撤回了此前一项备受争议的 AI 训练政策。",
+    "key_points": [
+      "谷歌因外部批评和调查而改变 AI 训练政策",
+      "政策逆转是对消费者权益组织关切的回应",
+      "律师事务所此前对谷歌的训练实践发起了调查"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "131a2d558afcd9b51d1e735d6a34e5ef",
+    "title": "Here’s what you need to know about AI’s potential threat to encryption",
+    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "技术教程",
+    "language": "en",
+    "published": "2026-11-30T16:40:30+00:00",
+    "content_snippet": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;",
+    "title_zh": "关于 AI 对加密技术潜在威胁，你需要知道的都在这里",
+    "summary_zh": "有传言称某前沿 AI 实验室可能已取得数学突破，能大幅简化大数分解，从而对现代加密体系构成严峻挑战。文章对此进行了解析。",
+    "key_points": [
+      "传言 AI 在分解大数方面取得数学突破",
+      "该突破可能严重威胁现有加密技术安全",
+      "文章解析了 AI 对加密系统的潜在风险"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "e4fb80341473d4c6a1449087fe70c6ff",
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-11-30T16:15:45+00:00",
+    "content_snippet": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+    "title_zh": "英伟达通过新招聘和追踪要求加强芯片管控",
+    "summary_zh": "为打击芯片走私和转运，英伟达宣布招聘新人员并实施追踪要求，表示将与政府和国会合作，加强对芯片流向的控制。",
+    "key_points": [
+      "英伟达通过增聘人员和强化追踪来管控芯片",
+      "旨在打击走私和非法转运芯片的行为",
+      "公司声明将与美国政府和国会合作"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "ca4c7e16ac51f546a34cece30356a7e1",
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-11-30T15:59:45+00:00",
+    "content_snippet": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+    "title_zh": "Anthropic 推迟发布下一代模型，呼吁立法放缓 AI 前沿步伐",
+    "summary_zh": "Anthropic 将下一代模型的预训练推迟六周，其 CEO 呼吁通过法律手段为 AI 前沿发展降速，但此举被批评者解读为别有用心的游说。",
+    "key_points": [
+      "预训练延期六周，CEO 呼吁立法控制 AI 速度",
+      "批评者认为这与其游说行为和泄露的法案草案矛盾"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "68cb453f0cfefa667d7831382d5707ec",
+    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+    "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-11-30T15:45:19+00:00",
+    "content_snippet": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+    "title_zh": "技嘉称“在华”英伟达服务器实为发往马来西亚",
+    "summary_zh": "针对有关英伟达 AI 服务器出现在中国的报道，台湾技嘉公司澄清称，该批服务器最初是发往马来西亚客户的，而非中国。",
+    "key_points": [
+      "技嘉否认英伟达服务器被运往中国的报道",
+      "公司澄清服务器最初是发货给马来西亚客户"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "ff97323b40653bec7628cb7b0e508152",
+    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+    "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-11-30T15:15:41+00:00",
+    "content_snippet": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that [&#8230;]",
+    "title_zh": "苹果与多家新闻出版商达成授权协议以改进 Siri AI",
+    "summary_zh": "苹果效仿其他科技公司，宣布与美联社、CNN、BBC 等多家新闻出版商建立商业合作关系，旨在使用其内容来提升 Siri AI 提供准确、及时网络信息的能力。",
+    "key_points": [
+      "苹果与多家主要新闻出版商达成内容授权合作",
+      "合作旨在提升 Siri AI 回答的准确性和时效性",
+      "Siri AI 将能整合合作媒体的新闻内容进行回答"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "a4cd0f2243cd48d7fa2e4fd0e08867cb",
+    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-11-30T15:10:04+00:00",
+    "content_snippet": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. [&#8230;]",
+    "title_zh": "Anthropic CEO 再次呼吁为AI发展踩下刹车",
+    "summary_zh": "Anthropic 首席执行官 Dario Amodei 再次呼吁减缓人工智能的发展，并提出针对前沿AI进行立法的建议，包括为AI使用设置“速度限制”，尽管其公司仍在持续发布新模型。",
+    "key_points": [
+      "CEO Amodei 呼吁立法为前沿AI设置使用速度限制",
+      "呼吁与公司自身持续快速发布新模型形成对比"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "090b7bccd051c6a9eb7806eaa3634ed2",
+    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+    "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-11-30T15:05:53+00:00",
+    "content_snippet": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+    "title_zh": "苹果与新闻出版商达成合作，提升Siri AI实用性",
+    "summary_zh": "在其他AI公司因使用新闻内容面临诉讼之际，苹果反其道而行之，选择与主流媒体及地方新闻机构建立合作关系，旨在使其Siri AI助手更加实用。",
+    "key_points": [
+      "苹果通过合作而非抓取来获取新闻内容",
+      "此举旨在提升Siri AI的回答质量与实用性"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "apple"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "585d844d5211d803cbbe8c7e08a1c13d",
+    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-11-30T15:03:11+00:00",
+    "content_snippet": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The [&#8230;]",
+    "title_zh": "黄仁勋称英伟达将强化AI出口管制合规",
+    "summary_zh": "英伟达CEO黄仁勋宣布公司将加强合规、培训及运营流程，防止受限国家获得其最先进的AI芯片。为此英伟达将新设首席合规官、首席安全官等三个新职位。",
+    "key_points": [
+      "英伟达新设首席合规官与首席安全官等职位",
+      "旨在强化流程，阻止被禁国家获取先进AI芯片"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  }
+]
