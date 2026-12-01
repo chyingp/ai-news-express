@@ -566,5 +566,81 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "3c318ae6c4d9f8e7928df4b2c0a1d647",
+    "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+    "url": "https://www.qbitai.com/2026/12/514127.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-12-01T05:02:59+00:00",
+    "content_snippet": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+    "title_zh": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+    "summary_zh": "哔哩哔哩（B站）在12月1日启动AI开源先锋计划，吸引GitHub上万星开发者入驻，并为AI开发者提供亿级流量扶持，旨在活跃其AI技术社区生态。",
+    "key_points": [
+      "B站推出AI开源先锋计划吸引顶级开发者",
+      "为AI开发者提供亿级流量扶持以活跃社区",
+      "GitHub上万星开发者批量入驻B站平台"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "bytedance"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "2ad7545505309782a278f8370fdd120c",
+    "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+    "url": "https://www.qbitai.com/2026/12/514115.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "zh",
+    "published": "2026-12-01T04:01:15+00:00",
+    "content_snippet": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+    "title_zh": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+    "summary_zh": "Anthropic的Claude内部模型在密码学领域取得重大突破，连续发表4篇论文，针对后量子密码学，其提出的385个定理全部通过了形式化验证工具Lean的证明。",
+    "key_points": [
+      "Claude模型在密码学领域连发4篇研究论文",
+      "研究聚焦后量子密码，385个定理通过Lean验证",
+      "并非针对RSA或ECC的传统密码破解问题"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "4733adddbfa2da21ea4eb427e2106041",
+    "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+    "url": "https://www.qbitai.com/2026/12/514071.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-12-01T03:45:57+00:00",
+    "content_snippet": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
+    "title_zh": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+    "summary_zh": "亿脑万象工业大模型在联合国全球首发，该模型致力于让物理AI理解材料、结构与工艺，从而将大模型技术应用在制造业车间场景，推动行业下一阶段发展。",
+    "key_points": [
+      "亿脑万象工业大模型选择在联合国进行全球首发",
+      "模型核心能力是理解材料、结构与工艺",
+      "目标是将物理AI引入制造业车间，实现工业应用"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
