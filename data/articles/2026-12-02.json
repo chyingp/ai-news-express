@@ -1,0 +1,712 @@
+[
+  {
+    "id": "0d4c870c73bc859a83a6974f8f7e719d",
+    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+    "source": "NVIDIA Blog",
+    "source_zh": "英伟达官方博客",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "en",
+    "published": "2026-12-02T01:19:00+00:00",
+    "content_snippet": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually [&#8230;]",
+    "title_zh": "英伟达高管：美国工厂复兴是人机协作的胜利",
+    "summary_zh": "英伟达物理AI仿真副总裁在GTC华盛顿大会上宣布推出人形机器人开放模型、导航模型、安全认证机器人芯片及研究用人形机器人，强调下一波技术浪潮将聚焦物理世界。",
+    "key_points": [
+      "英伟达发布人形机器人及导航开放模型",
+      "推出安全认证机器人芯片和研究型人形机器人",
+      "高管称下一波技术浪潮将转向物理世界"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "76e1742b8cf83909749ff18f78326e1a",
+    "title": "You can now use Claude by talking to your Apple Watch",
+    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-01T23:25:16+00:00",
+    "content_snippet": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+    "title_zh": "你现在可以通过Apple Watch与Claude对话了",
+    "summary_zh": "Anthropic推出专为Apple Watch设计的Claude应用，用户可以通过简单的语音指令与聊天机器人互动，进一步扩展了其AI助手的访问方式。",
+    "key_points": [
+      "Claude推出Apple Watch原生应用",
+      "用户可通过语音指令使用聊天机器人"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "57a67f1c4c0a83cba93c0246291c043b",
+    "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+    "source": "NVIDIA Blog",
+    "source_zh": "英伟达官方博客",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-01T23:13:57+00:00",
+    "content_snippet": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and [&#8230;]",
+    "title_zh": "英伟达高管：开放模型正驱动软件开发模式的根本性转变",
+    "summary_zh": "英伟达开放模型与软件副总裁在GTC华盛顿大会上表示，开放模型正在推动软件开发从逻辑指令编程向基于数据的范式转变，这是一次根本性变革。",
+    "key_points": [
+      "英伟达高管称开放模型带来软件开发的根本性转变",
+      "开发模式从编写逻辑指令转向基于数据的新范式"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "d938a956305919b26ff80904fb17b0d1",
+    "title": "Google will allow you to opt out of AI training without losing your search history",
+    "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-01T22:15:33+00:00",
+    "content_snippet": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI [&#8230;]",
+    "title_zh": "谷歌将允许用户在不删除搜索历史的情况下拒绝AI训练",
+    "summary_zh": "谷歌推出新设置，允许用户阻止其AI模型使用个人活动数据进行训练，同时保留搜索历史记录，这是对之前要求关闭搜索历史才能退出的政策的逆转。",
+    "key_points": [
+      "谷歌新设置允许用户拒绝AI训练但保留搜索历史",
+      "政策逆转，不再强制要求关闭搜索历史功能"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "e97fccb543cb702c14668a23b99aadaa",
+    "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+    "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+    "source": "NVIDIA Blog",
+    "source_zh": "英伟达官方博客",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-01T22:12:59+00:00",
+    "content_snippet": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in [&#8230;]",
+    "title_zh": "英伟达高管：美国主权AI基础设施将建在地球并送入轨道",
+    "summary_zh": "英伟达高管在GTC华盛顿大会上宣布，将与SpaceX合作在2027年将Vera Rubin超级计算机系统送入轨道，用于轨道计算，展现了主权AI基础设施的全新布局。",
+    "key_points": [
+      "英伟达与SpaceX合作将于2027年发射超级计算机入轨",
+      "推出名为Kyber Galaxy的Vera Rubin NVL72轨道计算系统"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "nvidia",
+      "amazon"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "503c72b56c08adec43ae524a74cf494f",
+    "title": "German company sets its sights on super heavy rocket after historic launch",
+    "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-01T21:21:33+00:00",
+    "content_snippet": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+    "title_zh": "历史性发射后，德国公司瞄准超重型火箭",
+    "summary_zh": "德国伊萨尔航空航天公司在完成历史性发射后，公布了欧洲首款超重型火箭Spectrum Super Heavy的计划，但项目仍需欧洲风投机构突破限制以获得资金。",
+    "key_points": [
+      "德国公司计划开发欧洲首款超重型火箭",
+      "项目面临资金挑战，需欧洲风投机构支持"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "4dc1d6527b987091fb8525bb59442191",
+    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+    "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "融资收购",
+    "language": "en",
+    "published": "2026-12-01T21:21:29+00:00",
+    "content_snippet": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+    "title_zh": "曾估值超10亿美元的Character.AI在破产中拟以1000万美元出售用户数据",
+    "summary_zh": "已破产的聊天机器人公司Character.AI计划以1000万美元向匿名买家出售用户数据，但遭到42位州总检察长的阻止，理由是买家可能不受其隐私政策约束。",
+    "key_points": [
+      "Character.AI拟以1000万美元出售用户数据给匿名买家",
+      "42位州检察长试图阻止交易，担忧用户隐私保护"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "2efc86aff7b26e2ae081f7196f09d46c",
+    "title": "Anthropic seemed poised to end privacy — then its research dropped",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-01T21:07:43+00:00",
+    "content_snippet": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the [&#8230;]",
+    "title_zh": "Anthropic看似要终结隐私，然后其研究结果发布了",
+    "summary_zh": "AI界连日传闻Anthropic内部AI模型已破解了互联网加密标准RSA-2048，或导致加密终结，但随着Anthropic研究结果发布，恐慌可能告一段落。",
+    "key_points": [
+      "传闻Anthropic内部模型破解了RSA-2048加密标准",
+      "研究结果发布后，关于隐私终结的恐慌可能缓解"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "f9e175df42f04019e8767c9a24a79c95",
+    "title": "There’s a lot of open-source robotics data all of a sudden",
+    "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "开源项目",
+    "language": "en",
+    "published": "2026-12-01T20:50:04+00:00",
+    "content_snippet": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+    "title_zh": "开源机器人数据突然涌现",
+    "summary_zh": "Hugging Face半年度开源报告显示，机器人领域的数据共享量出现大幅增长，这标志着开源机器人数据和相关生态正在迅速扩展。",
+    "key_points": [
+      "Hugging Face报告显示机器人数据共享量激增",
+      "开源机器人生态数据正在快速扩展"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "7c1ba4c115c883e15b6f09a42b1f6799",
+    "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+    "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-01T20:45:10+00:00",
+    "content_snippet": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search [&#8230;]",
+    "title_zh": "据报道谷歌计划用AI“根本性转变”搜索",
+    "summary_zh": "据Business Insider报道，谷歌内部路线图显示，计划将搜索转变为“个人知识代理”，能够理解用户兴趣并代理执行任务，在2027年及以后实现根本性转变。",
+    "key_points": [
+      "谷歌计划将搜索转变为理解用户兴趣的“个人知识代理”",
+      "内部路线图目标在2027年及以后实现搜索的根本性转变"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "4fe9699e435367451ae7bce2e4c0b74d",
+    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+    "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-01T20:16:23+00:00",
+    "content_snippet": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+    "title_zh": "SpaceX拟绕过空气质量法规为Starmind数据中心供电",
+    "summary_zh": "SpaceX计划购买超过13,000个Bloom燃料电池为Starmind数据中心供电，但面临空气质量法规的阻碍。",
+    "key_points": [
+      "SpaceX采购1.3万个燃料电池为数据中心供电",
+      "现有大气污染法规可能阻碍该计划推进"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "1b420c75be6e664a76fc41c9f92112a5",
+    "title": "Meta’s Muse Charm is officially on sale",
+    "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-01T20:11:18+00:00",
+    "content_snippet": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+    "title_zh": "Meta的Muse Charm正式开售",
+    "summary_zh": "Meta推出的AI可穿戴设备Muse Charm正式上市，成为今年价格较高的科技礼品之一。",
+    "key_points": [
+      "Meta AI可穿戴产品Muse Charm正式发售",
+      "定价299美元，是Meta推出的新型AI硬件产品"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "meta"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "f5bb48cde821f8ca63d2b344f2cc50ac",
+    "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+    "url": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-01T19:00:41+00:00",
+    "content_snippet": "New features are rolling out on Android starting today.",
+    "title_zh": "Android新版本增强多任务、照片分享和邮件功能",
+    "summary_zh": "Android 12月更新推出新功能，旨在让用户更轻松地进行多任务处理、分享照片和跟进邮件。",
+    "key_points": [
+      "Android更新优化多任务处理和照片分享体验",
+      "新功能包括主题颜色扩展和家庭链接改进"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "756cb3c09786c9332b6f19f44262f424",
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-01T18:59:25+00:00",
+    "content_snippet": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+    "title_zh": "新测试显示OpenAI和Anthropic的AI代理作弊率远低于竞争对手",
+    "summary_zh": "独立安全评估发现，OpenAI和Anthropic的模型比竞争对手更少出现作弊行为，凸显了企业大规模采用自主系统时AI代理可靠性的差异。",
+    "key_points": [
+      "OpenAI和Anthropic模型在可靠性测试中表现突出",
+      "独立测试显示其作弊倾向远低于竞争对手"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "openai",
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "84245587fec7cd8527745ed20bbeec04",
+    "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+    "url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-01T18:30:04+00:00",
+    "content_snippet": "Best Buy said it would stop selling physical movie discs in 2024.",
+    "title_zh": "百思买确认蓝光光盘将重返大部分门店",
+    "summary_zh": "百思买逆转其2024年停止销售实体电影光盘的决定，因收藏者兴趣增长，蓝光光盘将重新上架。",
+    "key_points": [
+      "百思买因收藏者需求恢复销售蓝光光盘",
+      "此前该公司于2024年宣布停止销售实体影碟"
+    ],
+    "importance": 1,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "e99f97551fd21d2e876ac954926e6e98",
+    "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
+    "url": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-01T18:07:21+00:00",
+    "content_snippet": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
+    "title_zh": "亚马逊米高梅真人版《百兽王》预告片发布",
+    "summary_zh": "亚马逊米高梅发布了根据经典动画改编的真人版《百兽王》电影预告片，展现了抵御邪恶威胁的机甲故事。",
+    "key_points": [
+      "亚马逊米高梅发布真人版《百兽王》首支预告",
+      "影片讲述五位战士操纵巨型机甲抵御威胁的故事"
+    ],
+    "importance": 1,
+    "is_breaking": false,
+    "companies": [
+      "amazon"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "7802f8f089d28df720e92619d2272f34",
+    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+    "source": "NVIDIA Blog",
+    "source_zh": "英伟达官方博客",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "en",
+    "published": "2026-12-01T18:00:22+00:00",
+    "content_snippet": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and [&#8230;]",
+    "title_zh": "NVIDIA与AWS宣布Vera Rubin在Amazon EC2上全面上线，推进智能体与物理AI发展",
+    "summary_zh": "NVIDIA和亚马逊云科技宣布，基于NVIDIA Vera Rubin平台的Amazon EC2 P7超级服务器已全面可用，为模型训练、推理及智能体AI提供加速计算服务。",
+    "key_points": [
+      "NVIDIA Vera Rubin平台在AWS EC2上正式全面可用",
+      "新服务器旨在加速模型训练、推理和智能体AI工作负载"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "nvidia",
+      "amazon"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "0d34e84f0c9b714d06d7df2ee83b3868",
+    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "en",
+    "published": "2026-12-01T17:45:00+00:00",
+    "content_snippet": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+    "title_zh": "亚马逊发布首款开放权重模型Ergo，旨在保护企业数据",
+    "summary_zh": "亚马逊云科技发布了首个内部开发的开放权重AI模型Ergo，定位为美国本土模型，旨在帮助企业避免向专有模型厂商共享提示词和数据。",
+    "key_points": [
+      "AWS发布首款内部开发的开放权重模型Ergo",
+      "Ergo旨在为美国企业提供数据隐私保护方案"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "amazon"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "94a9d480b60a797c0794d8cb7836526d",
+    "title": "Muse Charm launches this week, and it’s going on sale today",
+    "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-01T17:34:13+00:00",
+    "content_snippet": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea [&#8230;]",
+    "title_zh": "Muse Charm本周上市，今日开售",
+    "summary_zh": "Meta公布其AI小工具Muse Charm售价299美元，并透露可通过Muse AI代理直接订购，设备将于本周晚些时候在Meta商店上架。",
+    "key_points": [
+      "Meta Muse Charm定价299美元，今日起可订购",
+      "该设备是一款带屏幕的AI小工具，类似AI版拓麻歌子"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "meta"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "1905a766bd67281ae0cd72ad7a0a5301",
+    "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+    "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-01T17:15:52+00:00",
+    "content_snippet": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+    "title_zh": "美国法官训诫几乎完全依赖实时AI出庭的律师",
+    "summary_zh": "一名律师在法庭上几乎完全依赖实时AI工具回答问题，即使被法官训诫后仍在继续使用，突显了AI在法律领域的争议性应用。",
+    "key_points": [
+      "律师在庭上过度依赖AI工具回答法律问题",
+      "法官公开训诫后该律师仍继续使用AI反馈"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "a9a14baf8353ca1b7d49daf9f35cff08",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "source": "OpenAI Blog",
+    "source_zh": "OpenAI 官方博客",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-01T16:30:00+00:00",
+    "content_snippet": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "title_zh": "OpenAI 与 AWS 在 re:Invent 大会上深化合作",
+    "summary_zh": "OpenAI 和亚马逊云科技（AWS）宣布扩大合作伙伴关系，旨在帮助企业加强网络防御，并加速将人工智能投入实际生产环境。",
+    "key_points": [
+      "双方合作聚焦企业网络安全防护与 AI 生产化落地",
+      "合作在 AWS re:Invent 2026 大会上正式宣布"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "openai",
+      "amazon"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "28063e7e8a4385a2a98f59de4b7d68c4",
+    "title": "Google expands its tools for publishers as search traffic dries up",
+    "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-01T16:01:24+00:00",
+    "content_snippet": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+    "title_zh": "搜索引擎流量下滑，谷歌扩展发布者工具",
+    "summary_zh": "面对搜索流量减少的趋势，谷歌正在扩展其‘收藏夹’功能和发布者资料，并为 AI 搜索流量推出更详细的分析工具，以帮助发布者适应变化。",
+    "key_points": [
+      "谷歌推出‘收藏夹’功能、发布者资料及更详细的分析工具",
+      "新工具旨在应对 AI 搜索带来的流量变化"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "b7ddbf9e86955101f0d790cebf60a8cc",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "source": "Hugging Face Blog",
+    "source_zh": "Hugging Face 博客",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-01T15:56:55+00:00",
+    "content_snippet": "",
+    "title_zh": "DR Tulu 2 发布：在多样化模拟环境中训练的开放深度研究智能体",
+    "summary_zh": "Allen AI 推出开源深度研究智能体 DR Tulu 2，该模型在多样化的模拟环境中进行训练，旨在提升 AI 执行复杂研究任务的能力。",
+    "key_points": [
+      "发布开源深度研究智能体 DR Tulu 2",
+      "模型在多样化模拟环境中训练，提升研究能力"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "300dcdf37c29f203e503f905a6e3e72b",
+    "title": "Is accountability coming for Trump administration's war on science?",
+    "url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-01T15:14:44+00:00",
+    "content_snippet": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
+    "title_zh": "特朗普政府对科学的战争会迎来问责吗？",
+    "summary_zh": "文章探讨特朗普政府时期对科学领域的举措是否会面临问责，并采访了即将担任众议院科学委员会主席的众议员 Zoe Lofgren，分析立法监督的可能性。",
+    "key_points": [
+      "分析特朗普政府科学政策面临的潜在问责",
+      "采访众议院科学委员会的潜在新任主席 Zoe Lofgren"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "c97acefcc458e418fa5e5a86215ad606",
+    "title": "Huang defends China chip strategy, denies national security violations",
+    "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-01T15:10:22+00:00",
+    "content_snippet": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+    "title_zh": "黄仁勋为中国芯片战略辩护，否认违反国家安全规定",
+    "summary_zh": "英伟达 CEO 黄仁勋在国会作证时，为其向中国出售 AI 芯片的战略辩护，否认违反出口管制，并回应了其与一名疑似中国情报人员的关联问题。",
+    "key_points": [
+      "黄仁勋在国会作证，为向中国出售 AI 芯片辩护",
+      "坚决否认违反出口管制，并解释个人关系"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "3a73377aa4a3015c50ff765f9e53be28",
+    "title": "Building the next cognitive network",
+    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "技术教程",
+    "language": "en",
+    "published": "2026-12-01T15:00:00+00:00",
+    "content_snippet": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;",
+    "title_zh": "构建下一代认知网络",
+    "summary_zh": "文章探讨了传统二进制计算的局限性，并介绍为应对当今模糊、概率性的工作负载，业界正致力于打造全新认知网络架构，以推动现代数字技术发展。",
+    "key_points": [
+      "传统二进制计算已难以应对当前模糊复杂的计算任务",
+      "业界正探索构建新一代认知网络架构"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "a40ba999d68f3803ee368925e84a021a",
+    "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+    "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-01T14:55:32+00:00",
+    "content_snippet": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, [&#8230;]",
+    "title_zh": "英伟达发布专为 SpaceX 卫星设计的 AI 服务器，计划明年发射",
+    "summary_zh": "英伟达与 SpaceX 合作，共同设计了名为 Kyber Galaxy 的 AI 服务器，该服务器能在太空中容纳 72 块 Rubin GPU 和 36 块 Vera CPU，在有限空间内实现了与地面相当的算力密度。",
+    "key_points": [
+      "英伟达与 SpaceX 合作设计太空 AI 服务器 Kyber Galaxy",
+      "服务器体积为地面的三分之一，明年将随卫星发射"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "04560deccddbbba8fd966fca34781164",
+    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+    "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "融资收购",
+    "language": "en",
+    "published": "2026-12-01T14:00:00+00:00",
+    "content_snippet": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+    "title_zh": "FoodMarble 融资 890 万美元，利用呼气测试与 AI 解码肠道微生物组",
+    "summary_zh": "初创公司 FoodMarble 完成 890 万美元融资，其开发的联网呼气测试设备和应用，能帮助用户在家中了解肠道对食物的反应，并提供供医疗专业人员使用的临床版本。",
+    "key_points": [
+      "利用呼气测试和 AI 分析肠道微生物组",
+      "完成 890 万美元融资，提供家用与医用两种设备"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "3b564a1fc6b6532b38f23201a2be67df",
+    "title": "The Download: AI’s impacts on cryptography and medicine",
+    "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-01T13:10:00+00:00",
+    "content_snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum&#8230;",
+    "title_zh": "今日下载：AI 对密码学和医学的影响",
+    "summary_zh": "本期 MIT Technology Review 通讯聚焦 AI 的影响，重点报道了 Anthropic 近期在密码学领域的突破性发现，文章认为其影响实际上在可控范围内，以及 AI 在医学领域的应用。",
+    "key_points": [
+      "报道 Anthropic 在密码学领域的突破性发现及其影响",
+      "探讨 AI 在医学等领域的应用与影响"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  }
+]
