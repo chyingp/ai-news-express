@@ -1,0 +1,421 @@
+[
+  {
+    "id": "3ef4e0d80cd94df6c4ee8390c7866ee9",
+    "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+    "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-02T19:01:43+00:00",
+    "content_snippet": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen [&#8230;]",
+    "title_zh": "Google 推出 Gemini 4 语音模型：响应速度提升三倍，可主动分析视频",
+    "summary_zh": "Google 发布了最新语音 AI 模型 Gemini 4 Live，声称响应速度比上一代快三倍，并向开发者推出可分析实时摄像头画面的“主动视频”功能。",
+    "key_points": [
+      "Gemini 4 Live 语音模型响应速度提升三倍",
+      "新增开发者“主动视频”选项，可分析实时画面"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "8feca21a5b516f4c353848387f939152",
+    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-02T17:02:00+00:00",
+    "content_snippet": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+    "title_zh": "Sonar CEO：AI 软件工厂仍需人类提供上下文和正确信息",
+    "summary_zh": "Sonar CEO 表示，在可预见的未来，编码智能体仍需人类介入以确保其获得正确的信息和上下文，AI 软件工厂无法完全脱离人类。",
+    "key_points": [
+      "编码智能体在可见未来仍需人类提供上下文",
+      "AI 软件工厂无法完全实现全自动化"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "1e9107a3d2656747d0b59a67eb477d05",
+    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-02T16:00:00+00:00",
+    "content_snippet": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+    "title_zh": "Instagram 打击未标注的逼真 AI 生成内容",
+    "summary_zh": "Instagram 要求逼真到足以被误认为真实照片的 AI 生成内容必须进行 AI 披露标注，以加大对未声明内容的打击力度。",
+    "key_points": [
+      "要求可误认为真实照片的 AI 内容必须标注",
+      "Meta 收紧对 AI 生成内容的披露政策"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "meta"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "db682fa5a93b33bc07b36c671189b484",
+    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-02T16:00:00+00:00",
+    "content_snippet": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule [&#8230;]",
+    "title_zh": "Instagram 禁止未标注的逼真 AI 内容出现在推荐流",
+    "summary_zh": "Meta 宣布新规，将屏蔽推荐流中未清晰标注的逼真 AI 内容，并扩展了 AI 标签要求，涵盖照片级真实感图片，以减少用户看到 AI 伪造内容。",
+    "key_points": [
+      "未标注的逼真 AI 内容将被移出推荐流",
+      "AI 标签要求扩展至照片级真实感图片"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "meta"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "935076eec52d7dbb9be65baf47b25d5c",
+    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-02T14:35:00+00:00",
+    "content_snippet": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+    "title_zh": "OpenAI 向 ChatGPT Plus 用户推出 Dots 智能体",
+    "summary_zh": "OpenAI 将其 Dots AI 智能体功能推送给 ChatGPT Plus 订阅用户，并同步更新了 ChatGPT 移动端应用设计，新增专属 Dots 标签页。",
+    "key_points": [
+      "Dots AI 智能体正式向 ChatGPT Plus 用户开放",
+      "ChatGPT 移动端应用新增 Dots 标签页"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "e11a97b2448c8a96f918568492ff2034",
+    "title": "OpenAI just dropped the cost of Dots by $80 a month",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-02T14:30:00+00:00",
+    "content_snippet": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the [&#8230;]",
+    "title_zh": "OpenAI 将 Dots 月费下调 80 美元，纳入 Plus 套餐",
+    "summary_zh": "OpenAI 宣布 Dots AI 智能体不再限于每月 100 美元的 Pro 套餐，即日起加入 20 美元的 ChatGPT Plus 订阅，变相降价 80 美元。",
+    "key_points": [
+      "Dots 从 100 美元 Pro 套餐下放至 20 美元 Plus 套餐"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "138b956f720639373411374edd9ad9c6",
+    "title": "Professor says West Point fired him for challenging climate science censorship",
+    "url": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-02T14:01:21+00:00",
+    "content_snippet": "His lawsuit claims the academy censored climate science and violated his speech rights.",
+    "title_zh": "教授称因挑战气候科学审查被西点军校解雇",
+    "summary_zh": "一名教授提起诉讼，指控西点军校因他挑战气候科学审查制度而将其解雇，声称校方压制科学讨论并侵犯了他的言论自由权利。",
+    "key_points": [
+      "教授指控西点军校压制气候科学讨论",
+      "诉讼称解雇行为侵犯了言论自由权"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "a649d103012d939a509336134c0cc3c1",
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-02T14:00:00+00:00",
+    "content_snippet": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+    "title_zh": "AWS 首次将 Anthropic Claude 模型引入本地化部署",
+    "summary_zh": "AWS 首次将其全托管 AI 工厂基础设施中的 Anthropic Claude 模型选项引入客户本地数据中心，实现该大模型的本地化部署。",
+    "key_points": [
+      "Anthropic Claude 首次可通过 AWS 进行本地部署",
+      "借助 AWS AI 工厂将模型带入客户自有数据中心"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "amazon",
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "bb2bba43f9093924a47a089a94ec7c45",
+    "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+    "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-02T13:10:00+00:00",
+    "content_snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that&#8230;",
+    "title_zh": "每日速览：英伟达承认芯片走私及噪音污染危害",
+    "summary_zh": "本期简报聚焦两大话题：黄仁勋承认英伟达芯片被走私进入中国的说法，以及探讨了人为噪音对动物造成的严重危害。",
+    "key_points": [
+      "黄仁勋承认确有英伟达芯片被走私至中国"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "560b6ad52ba1557c3f2f2762fc490970",
+    "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+    "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "融资收购",
+    "language": "en",
+    "published": "2026-12-02T13:01:50+00:00",
+    "content_snippet": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+    "title_zh": "安巴尼旗下 Jio 联手埃森哲，以 4.8 亿美元进军美国企业 AI 市场",
+    "summary_zh": "印度信实工业旗下的 Jio 与埃森哲成立 4.8 亿美元合资企业，利用信实业务开发测试 AI 产品，并借助埃森哲的全球客户网络销售，剑指美国企业 AI 市场。",
+    "key_points": [
+      "Jio 与埃森哲成立 4.8 亿美元 AI 合资企业",
+      "结合信实研发能力与埃森哲全球客户网络"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "fa56c6a5c2fd6075eac953819d86102f",
+    "title": "You can now hail a robotaxi through Uber in Las Vegas",
+    "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-02T13:00:22+00:00",
+    "content_snippet": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
+    "title_zh": "现在你可以在拉斯维加斯通过 Uber 叫到自动驾驶出租车了",
+    "summary_zh": "拉斯维加斯街头现可通过 Uber 应用呼叫自动驾驶出租车，服务来自 Motional、Zoox 和 Waymo 等多家公司，标志着自动驾驶出行在大城市的进一步商业化落地。",
+    "key_points": [
+      "Uber 在拉斯维加斯整合多家无人驾驶出租车服务",
+      "Motional 在拉斯维加斯正式推出全无人驾驶出租车服务",
+      "Zoox 与 Waymo 的自动驾驶车辆也在该市运营"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "b382732c910e6c9d249e0d59f68faa1c",
+    "title": "Motional goes driverless in Las Vegas",
+    "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-02T13:00:00+00:00",
+    "content_snippet": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+    "title_zh": "Motional 在拉斯维加斯实现完全无人驾驶运营",
+    "summary_zh": "现代汽车集团控股的自动驾驶公司 Motional，在拉斯维加斯通过 Uber 平台推出了完全无人驾驶的出租车服务，标志着其技术向商业化运营迈出关键一步。",
+    "key_points": [
+      "Motional 由现代汽车集团控股，专注自动驾驶技术",
+      "通过 Uber 平台在拉斯维加斯推出全无人驾驶出租车",
+      "加速了 Uber 在自动驾驶出租车领域的布局"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "1fae24a864675a741e931f721f9d3031",
+    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "融资收购",
+    "language": "en",
+    "published": "2026-12-02T13:00:00+00:00",
+    "content_snippet": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+    "title_zh": "红杉、Index、Bessemer 投资 Ora 7500 万美元，让网页为 AI 智能体做好准备",
+    "summary_zh": "成立仅六个月、估值达 4.35 亿美元的初创公司 Ora，获得顶级风投的 7500 万美元融资。公司正与 Google、Anthropic 和 OpenAI 合作，进行 AI 智能体相关研究。",
+    "key_points": [
+      "Ora 成立半年估值 4.35 亿美元，获红杉等 7500 万美元融资",
+      "Ora 致力于使网页内容更适配 AI 智能体的访问与交互",
+      "公司正与 Google、Anthropic 和 OpenAI 合作研究"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "google",
+      "anthropic",
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "e50fc56ffb3755a82376d8d188cac694",
+    "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+    "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-02T12:27:57+00:00",
+    "content_snippet": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search [&#8230;]",
+    "title_zh": "谷歌更新搜索功能，更易找到你的常用网站",
+    "summary_zh": "谷歌正在推出搜索更新，新的“收藏夹”功能统一了用户在热门新闻、发现和 AI 模式等板块中看到的内容，让用户更容易看到自己偏爱的网站，并帮助发布商了解曝光情况。",
+    "key_points": [
+      "谷歌推出统一的“收藏夹”功能，优化个性化内容发现",
+      "更新覆盖搜索、发现和 AI 模式等多个产品",
+      "帮助发布商追踪在 AI 搜索功能中的展示频率"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "b85553988bbc1c84cc6f1f0b984ae898",
+    "title": "Do adults need a measles booster vaccine? It's complicated.",
+    "url": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-02T12:00:02+00:00",
+    "content_snippet": "The quick guide for protecting yourself against measles now that it's back",
+    "title_zh": "成年人需要接种麻疹加强针吗？情况很复杂",
+    "summary_zh": "随着麻疹疫情再次出现，本文提供了一份保护自己免受麻疹侵害的快速指南，探讨了成年人是否需要以及为何需要补种疫苗的复杂情况。",
+    "key_points": [
+      "麻疹疫情卷土重来，引发对成人免疫力担忧",
+      "判断是否需要加强针需考虑疫苗接种史和风险因素",
+      "文章提供快速指南帮助公众了解如何防护"
+    ],
+    "importance": 1,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "896df37b7ed75e7d6af79b3ba24e1b1e",
+    "title": "Will Congress hunt Jensen Huang for sport?",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-02T12:00:00+00:00",
+    "content_snippet": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of [&#8230;]",
+    "title_zh": "国会会把黄仁勋当作娱乐猎物吗？",
+    "summary_zh": "文章评论了硅谷将公司价值押注于黄仁勋个人的“伟人理论”，认为此举在战略上不明智，但会为公众提供娱乐，特别是围绕其回归英伟达后引发的政治关注。",
+    "key_points": [
+      "评论硅谷对黄仁勋个人作用的过度依赖和炒作",
+      "批评科技界奉行的“伟人理论”存在战略风险",
+      "探讨黄仁勋回归英伟达后可能面临的政治审查"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "26298168607d623bc5a097e132512f70",
+    "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+    "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-02T10:00:00+00:00",
+    "content_snippet": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look&#8230;",
+    "title_zh": "圆桌讨论：2026年回顾与2027年展望",
+    "summary_zh": "《麻省理工科技评论》举办年终圆桌讨论，执行编辑与资深气候和 AI 记者将一起回顾 2026 年人工智能和气候技术领域的重大事件，并展望 2027 年的变革与新趋势。",
+    "key_points": [
+      "MIT科技评论举办年终活动，回顾2026年AI和气候科技大事件",
+      "探讨2027年这两个关键领域可能出现的新变化和发展方向",
+      "由执行编辑与资深气候和AI记者进行对话"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  }
+]
