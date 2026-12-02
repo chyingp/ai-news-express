@@ -708,5 +708,55 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "804602c1a60094bcf34fee662fd921b8",
+    "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+    "url": "https://www.qbitai.com/2026/12/514404.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "zh",
+    "published": "2026-12-02T06:22:10+00:00",
+    "content_snippet": "万亿参数，2200 Token/s",
+    "title_zh": "「云计算一哥」首个开源大模型发布！万亿参数，2200 Token/s",
+    "summary_zh": "云计算巨头发布首个万亿参数级开源大模型，推理速度达2200 Token/s，被认为有美版DeepSeek的风格。",
+    "key_points": [
+      "云计算一哥发布首个万亿参数开源大模型",
+      "推理速度高达2200 Token/s，性能强劲",
+      "被评价为有美版DeepSeek的风格"
+    ],
+    "importance": 5,
+    "is_breaking": true,
+    "companies": [
+      "amazon"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "539de8712e25c7487c3006ed78daec2b",
+    "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+    "url": "https://www.qbitai.com/2026/12/514400.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "融资收购",
+    "language": "zh",
+    "published": "2026-12-02T06:04:44+00:00",
+    "content_snippet": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+    "title_zh": "OmAI联汇完成新一轮融资，加速物理AI基础模型落地",
+    "summary_zh": "OmAI联汇获得新一轮融资，将加速其端侧原生多模态基础模型的研发，推动AI在真实物理世界规模化应用。",
+    "key_points": [
+      "OmAI联汇获资本青睐完成新一轮融资",
+      "专注于端侧原生多模态物理AI基础模型",
+      "推动AI在真实物理世界的规模化落地"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
