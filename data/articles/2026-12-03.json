@@ -593,5 +593,80 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "8335df6afa77c9ad823fbd427737eaeb",
+    "title": "The Download: A renewables power couple and encryption alarm bells",
+    "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-03T13:10:00+00:00",
+    "content_snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,&#8230;",
+    "title_zh": "The Download：可再生能源黄金搭档与加密警报",
+    "summary_zh": "本期《The Download》探讨两大科技主题：风能与太阳能如何互补实现低成本清洁电力，以及人工智能带来的新威胁正促使业界呼吁升级加密标准。",
+    "key_points": [
+      "风能和太阳能的互补特性可降低清洁能源成本",
+      "AI带来的威胁正促使业界呼吁升级加密标准"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "57a9a49cc8d0519d30d5db1e124df97f",
+    "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-03T10:28:30+00:00",
+    "content_snippet": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from [&#8230;]",
+    "title_zh": "Anthropic、OpenAI等公司敦促行业紧急升级至高级加密标准",
+    "summary_zh": "Anthropic、OpenAI、亚马逊、苹果等科技巨头发表联合声明，支持美国政府指南，呼吁各机构组织迅速采用先进加密标准，以应对人工智能带来的不断演变的威胁。",
+    "key_points": [
+      "顶级AI公司与科技巨头联合呼吁升级加密标准",
+      "此举旨在应对AI对现有加密系统形成的潜在破解威胁",
+      "联合声明支持美国政府相关的安全指导方针"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "anthropic",
+      "openai",
+      "amazon"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "4d178e968236ba6778053a9990bdd55f",
+    "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+    "url": "https://www.qbitai.com/2026/12/514545.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-12-03T06:41:33+00:00",
+    "content_snippet": "AI数据行业的游戏规则变了",
+    "title_zh": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+    "summary_zh": "AI数据行业的游戏规则已变，中国创业公司通过提供更高阶的数据服务，在市场中实现爆发式增长，开始对标估值200亿美元的美国数据独角兽Mercor。",
+    "key_points": [
+      "中国AI数据服务商以高阶数据产品实现十倍增长",
+      "新模式开始对标美国200亿美元独角兽Mercor",
+      "AI数据行业正从简单标注转向更高价值的服务"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
