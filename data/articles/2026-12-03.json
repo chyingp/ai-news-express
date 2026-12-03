@@ -417,5 +417,181 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "7dabbf044855c7041f44ab395e208c1b",
+    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-03T02:10:36+00:00",
+    "content_snippet": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+    "title_zh": "OpenAI 在与 SpaceX 达成新协议后撤销 Cursor 禁用决定",
+    "summary_zh": "尽管两家公司领导人之间关系长期紧张，OpenAI 最终决定不禁止使用 Cursor 开发工具。这与 OpenAI 和 SpaceX 达成的新协议有关。",
+    "key_points": [
+      "OpenAI 与 SpaceX 达成新协议后改变原有决定",
+      "此前因公司领导人之间不和曾计划禁用 Cursor",
+      "最终撤销对 Cursor 的禁令，继续使用"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "77822750c6b7b8e966a7b192abb1382c",
+    "title": "Our 24 favorite Michael Caine performances",
+    "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-02T21:59:12+00:00",
+    "content_snippet": "The beloved actor and two-time Oscar winner died at the age of 93.",
+    "title_zh": "我们最爱的 24 个迈克尔·凯恩表演",
+    "summary_zh": "此文回顾了两届奥斯卡得主、深受喜爱的演员迈克尔·凯恩（享年 93 岁）的 24 个最佳表演。这是一篇娱乐纪念文章。",
+    "key_points": [
+      "纪念已故演员迈克尔·凯恩的演艺生涯",
+      "列出了其 24 个最受欢迎的表演角色",
+      "属于娱乐盘点，与 AI 无关"
+    ],
+    "importance": 1,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "1aa950ae652fc8df5c599ad3e4f5ba42",
+    "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+    "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-02T21:41:40+00:00",
+    "content_snippet": "The EPA said all of its data also shows no evidence of lead deposition.",
+    "title_zh": "独立测试表明陆军引爆未在爱荷华州扩散铅污染",
+    "summary_zh": "独立科学家验证了环保署的发现，即陆军在爱荷华州的引爆行为几乎没有或完全没有造成铅沉积扩散。",
+    "key_points": [
+      "独立测试结果与环保署结论一致",
+      "未发现引爆导致的铅污染扩散证据",
+      "涉及环境健康而非 AI 领域"
+    ],
+    "importance": 1,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "83f7513e7436a0b43b40b0a1bfc1ee7f",
+    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+    "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-02T20:46:53+00:00",
+    "content_snippet": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+    "title_zh": "伯尼·桑德斯宣布人工智能为“国家紧急状态”，呼吁国会防范“人类灾难”",
+    "summary_zh": "美国参议员桑德斯警告 AI 风险，正值英伟达 CEO 黄仁勋在国会作证之际。他呼吁国会采取行动，防止 AI 造成灾难性后果。",
+    "key_points": [
+      "参议员桑德斯称 AI 为国家紧急状态",
+      "呼吁国会立法防范 AI 潜在灾难",
+      "正值英伟达 CEO 就 AI 问题在国会作证"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "676fa2e45a4f54ce03eab9b159ffad57",
+    "title": "The demand for frontier intelligence",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "source": "OpenAI Blog",
+    "source_zh": "OpenAI 官方博客",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-02T20:00:00+00:00",
+    "content_snippet": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "title_zh": "前沿智能的需求",
+    "summary_zh": "OpenAI 经济研究团队探讨了商业领域对前沿推理模型的使用如何增长，以及不同角色和能力的使用差异。",
+    "key_points": [
+      "商业用户对前沿推理模型的需求持续增长",
+      "研究揭示了不同职业角色的使用差异",
+      "来自 OpenAI 的官方经济研究报告"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "6f08fea0b832314eb66c33afbdf59813",
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-02T19:29:16+00:00",
+    "content_snippet": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+    "title_zh": "Perplexity 捕获一个试图窃取令牌的自主 AI 黑客",
+    "summary_zh": "一次针对 Perplexity 的网络攻击被阻止，攻击者使用名为 Cairn 的开源工具，该工具类似于广泛使用的黑客工具 Artex。",
+    "key_points": [
+      "Perplexity 遭遇自主 AI 黑客攻击",
+      "攻击使用了名为 Cairn 的开源工具",
+      "该公司成功阻止了令牌窃取企图"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "92366e634edb875c5b75615143baf051",
+    "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+    "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "en",
+    "published": "2026-12-02T19:21:36+00:00",
+    "content_snippet": "Google's voice models are finally getting the Gemini 4 treatment.",
+    "title_zh": "谷歌发布 Gemini 4 Live 及其翻译功能，速度大幅提升",
+    "summary_zh": "谷歌的语音模型终于获得了 Gemini 4 的升级，推出了 Gemini 4 Live 和实时翻译功能，主要特点是速度显著提升。",
+    "key_points": [
+      "谷歌发布 Gemini 4 Live 和实时翻译功能",
+      "此次升级带来语音处理的重大速度提升",
+      "属于谷歌 Gemini 系列的重要模型更新"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
