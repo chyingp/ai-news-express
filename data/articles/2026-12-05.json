@@ -1,0 +1,121 @@
+[
+  {
+    "id": "05b41f8bb0e080d9bf5801ceeac1345a",
+    "title": "Ars Live: How to make sure AI benefits society",
+    "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-04T19:48:39+00:00",
+    "content_snippet": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+    "title_zh": "Ars Live 活动：如何确保人工智能造福社会",
+    "summary_zh": "Ars Technica 将举办线上直播，邀请曾参与制定美国《人工智能权利法案》的 Alondra Nelson 探讨如何引导 AI 技术发展以惠及社会。",
+    "key_points": [
+      "嘉宾 Alondra Nelson 曾参与制定人工智能权利法案",
+      "讨论重点在于引导 AI 技术产生积极社会影响"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "1f2266d645acbb6e19793116106437f7",
+    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-04T18:45:03+00:00",
+    "content_snippet": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [&#8230;]",
+    "title_zh": "特朗普对黄仁勋态度摇摆不定？",
+    "summary_zh": "美国总统特朗普在英伟达 CEO 黄仁勋接受参议院银行委员会两天质询后，公开表示其行为“肯定不是犯罪”，但其前后表态显得模棱两可。",
+    "key_points": [
+      "黄仁勋刚结束参议院银行委员会为期两天的质询",
+      "特朗普称从听证会情况看黄仁勋并无犯罪行为"
+    ],
+    "importance": 3,
+    "is_breaking": true,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "e4c858d2281b0624f97c4a10ace21a1b",
+    "title": "The European Space Agency is seeking its own human spaceflight program",
+    "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-04T18:27:06+00:00",
+    "content_snippet": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+    "title_zh": "欧洲航天局寻求建立自主载人航天计划",
+    "summary_zh": "欧洲航天局官员表示，若欧洲希望继续探索太空，必须拥有自己的载人航天能力，以减少对外部的依赖，应对未来巨大的不确定性。",
+    "key_points": [
+      "欧洲航天局强调欧洲自主载人航天的战略必要性",
+      "旨在降低未来欧洲太空探索的外部不确定性"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "36c9e1ec4903dcc8789eb556d43e582c",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "source": "OpenAI Blog",
+    "source_zh": "OpenAI 官方博客",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-04T16:00:00+00:00",
+    "content_snippet": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "title_zh": "为加州公职人员扩大 AI 访问权限",
+    "summary_zh": "OpenAI 宣布，符合条件的加州政府和地方机构可获 ChatGPT Enterprise 版本，免除每用户月度平台费，并提供半价使用优惠。",
+    "key_points": [
+      "向加州政府及地方机构提供 ChatGPT Enterprise 版本",
+      "免除月度平台费，使用费用直接打五折"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "aab698177d58167b9fb48a470784df99",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "source": "Hugging Face Blog",
+    "source_zh": "Hugging Face 博客",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "en",
+    "published": "2026-12-04T15:30:06+00:00",
+    "content_snippet": "",
+    "title_zh": "Ash：为边缘计算打造的领先物理 AI 模型",
+    "summary_zh": "Hugging Face 博客介绍了名为 Ash 的紧凑型机器人模型，该模型专为边缘设备设计，代表了物理世界 AI 模型的最新进展。",
+    "key_points": [
+      "Ash 是一款聚焦边缘计算的紧凑型机器人模型",
+      "属于物理 AI 模型，旨在推动机器人技术发展"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  }
+]
