@@ -464,5 +464,155 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "99be11bca27ba4309874a59447300cb2",
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-04T00:35:52+00:00",
+    "content_snippet": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+    "title_zh": "英伟达CEO黄仁勋在参议院听证会信誉受损",
+    "summary_zh": "两党参议员在听证会上质疑黄仁勋的信誉，就其公司芯片走私至中国、与特朗普关系及个人绯闻提出质询。",
+    "key_points": [
+      "黄仁勋被两党议员就芯片走私中国等问题严厉质询",
+      "听证会聚焦其与中国交易、政商关系和个人丑闻",
+      "黄仁勋的可信度遭遇重大打击"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "68f01080d7d28fa6ecb3200011ba0fba",
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-04T00:14:12+00:00",
+    "content_snippet": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+    "title_zh": "议员沃伦：黄仁勋向国会撒谎，应被起诉",
+    "summary_zh": "参议院银行委员会资深议员沃伦指责英伟达CEO黄仁勋向国会提供虚假证词，并表示将推动司法部介入进行刑事调查。",
+    "key_points": [
+      "沃伦议员指控黄仁勋向国会撒谎",
+      "她将推动将此案移交司法部进行刑事起诉"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "301a8f4ac46737266eff4bdf2dbd46c3",
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+    "source": "NVIDIA Blog",
+    "source_zh": "英伟达官方博客",
+    "source_type": "rss",
+    "category": "技术教程",
+    "language": "en",
+    "published": "2026-12-03T23:53:06+00:00",
+    "content_snippet": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, [&#8230;]",
+    "title_zh": "英伟达高管：网络将服务器机架连接为“一台计算机”",
+    "summary_zh": "英伟达网络高级副总裁在GTC大会演讲中提出，通过高速网络可将服务器机架中的所有计算组件整合为单一的超级计算单元。",
+    "key_points": [
+      "英伟达高管提出将服务器集群整合为单一计算单元的愿景",
+      "该理念旨在为超级智能工厂提供一体化的计算能力"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "b7a235e5806cfc52f561f2ab484e1d2c",
+    "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+    "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+    "source": "NVIDIA Blog",
+    "source_zh": "英伟达官方博客",
+    "source_type": "rss",
+    "category": "技术教程",
+    "language": "en",
+    "published": "2026-12-03T23:41:53+00:00",
+    "content_snippet": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is [&#8230;]",
+    "title_zh": "从开关到调光器：英伟达高管谈与电网协同的数据中心",
+    "summary_zh": "英伟达高管指出，传统数据中心像电灯开关一样运作，而新一代数据中心将像调光器，能在电网承压时灵活降低能耗，并在电便宜时增加计算。",
+    "key_points": [
+      "新一代数据中心将如调光器般灵活调节能耗",
+      "此举旨在缓解电网压力并优化计算成本"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "2bbc3ec16c8aae4c0c964f2312c17209",
+    "title": "Silicon Valley, is this your king?",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-03T23:15:00+00:00",
+    "content_snippet": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking [&#8230;]",
+    "title_zh": "硅谷，这就是你们的王者吗？",
+    "summary_zh": "针对黄仁勋在参议院灾难性的表现，评论文章讽刺其并非人工智能行业鼓吹者口中不可替代的天才，其听证会表现令人大跌眼镜。",
+    "key_points": [
+      "评论文章讽刺黄仁勋国会听证会表现惨不忍睹",
+      "质疑其并非行业鼓吹的不可或缺的领袖"
+    ],
+    "importance": 3,
+    "is_breaking": true,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "93f9531a42214eb46cd35b4ea7dae11a",
+    "title": "Rumors of the encryption AI apocalypse keep coming",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-03T22:59:14+00:00",
+    "content_snippet": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors [&#8230;]",
+    "title_zh": "人工智能破解加密的末日传言持续发酵",
+    "summary_zh": "多位业界领袖发出严重警告，称AI已具备破解现有加密标准的能力，或导致比特币等加密货币终结，呼吁尽快升级加密标准。",
+    "key_points": [
+      "业界领袖警告人工智能可能已破解当前加密标准",
+      "传言称比特币等加密货币面临生存威胁",
+      "专家呼吁尽快部署更先进的加密技术"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
