@@ -614,5 +614,132 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "4015bd1db3bfbeae1acf2fb8d28c8233",
+    "title": "Reframing reality",
+    "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-04T12:00:00+00:00",
+    "content_snippet": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
+    "title_zh": "重塑现实：AI视频工具如何用真实素材生成虚假视角",
+    "summary_zh": "2026年，AI视频工具已能利用真实拍摄素材生成不同虚假镜头角度的画面，模糊现实与虚构的边界。该技术引发了关于视频真实性的深层讨论。",
+    "key_points": [
+      "AI视频工具可使用真实素材生成虚假镜头角度",
+      "技术模糊了现实与虚构的界限",
+      "引发关于视频真实性的讨论"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "f4c0202f860a3eb72965c67d1d5ebf1a",
+    "title": "Here’s how AI is hijacking the drug industry from the inside",
+    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-04T10:00:00+00:00",
+    "content_snippet": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario&#8230;",
+    "title_zh": "AI如何从内部劫持制药行业",
+    "summary_zh": "文章以Anthropic上市为引子，探讨AI实验室正以前沿技术深度介入并改变制药行业，如同宣称“现在我是船长了”，对传统制药流程产生颠覆性影响。",
+    "key_points": [
+      "Anthropic上市后深度介入制药行业",
+      "AI技术正在颠覆传统药物研发",
+      "制药行业正被AI从内部'劫持'"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "bce34ad747c90c87fa22a4d04ca0e3d4",
+    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+    "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-04T10:00:00+00:00",
+    "content_snippet": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it&#8230;",
+    "title_zh": "吸气式发动机竞赛瞄准超低地球轨道",
+    "summary_zh": "一场国际竞赛正围绕超低地球轨道展开，多团队研发吸气式电推进系统，通过采集稀薄大气作为推进剂，使卫星能在此轨道长期驻留，争夺太空新边疆。",
+    "key_points": [
+      "多国团队研发吸气式电推进系统",
+      "技术能让卫星在超低地球轨道长期驻留",
+      "争夺超低轨道空间资源成为国际竞赛焦点"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "f6bd5d7da7b85d2f49ff57508c9c41ac",
+    "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+    "url": "https://www.qbitai.com/2026/12/515018.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "zh",
+    "published": "2026-12-04T06:37:47+00:00",
+    "content_snippet": "",
+    "title_zh": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+    "summary_zh": "OpenAI CEO山姆·奥特曼与xAI创始人埃隆·马斯克达成和解，xAI的Grok Build将重新获得并使用OpenAI全系列GPT-6模型，标志双方关系缓和。",
+    "key_points": [
+      "奥特曼与马斯克达成和解",
+      "Grok Build重新获得GPT-6全系模型使用权",
+      "OpenAI与xAI关系缓和"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [
+      "openai",
+      "xai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "9a36ab5a3fbd7f114c0aa21aac54fa4c",
+    "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+    "url": "https://www.qbitai.com/2026/12/514978.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-12-04T06:30:35+00:00",
+    "content_snippet": "全组共用一个AI同事，超丝滑！",
+    "title_zh": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态",
+    "summary_zh": "字节跳动旗下豆包推出工作AI同事，能加入企业通讯录、处理审批流程，实现团队共用和协作，展示了一种更高级的企业AI助手形态。",
+    "key_points": [
+      "字节跳动发布可团队共用的豆包工作AI同事",
+      "AI可加入通讯录、走审批流程",
+      "展示了企业AI助手的前沿形态"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "bytedance"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
