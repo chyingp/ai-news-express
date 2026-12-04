@@ -741,5 +741,75 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "277f68ff6d6fc13d696497664e8e2302",
+    "title": "DoorDash systems were hacked using ‘automated AI tools’",
+    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业动态",
+    "language": "en",
+    "published": "2026-12-04T13:57:34+00:00",
+    "content_snippet": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
+    "title_zh": "DoorDash 系统遭“自动化 AI 工具”入侵",
+    "summary_zh": "DoorDash 披露一起数据泄露事件，黑客利用自动化 AI 工具入侵其系统，暴露了用户的地址和联系信息。",
+    "key_points": [
+      "黑客使用自动化 AI 工具攻击 DoorDash 系统",
+      "泄露用户地址和联系方式等敏感数据",
+      "事件发生于 11 月，公司已发布公告"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "5bd2716a43326c55d15354181ef8d8c8",
+    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+    "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "技术教程",
+    "language": "en",
+    "published": "2026-12-04T13:10:00+00:00",
+    "content_snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s&#8230;",
+    "title_zh": "下载：吸气式卫星与 AI 制药行业接管",
+    "summary_zh": "本期简报涵盖两项技术动态：吸气式发动机在超低地球轨道的竞争，以及 AI 在制药行业日益主导的趋势。",
+    "key_points": [
+      "吸气式卫星发动机争夺超低轨道主导权",
+      "AI 正在逐步接管药物研发产业"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "2b8705319b4aadabac312d01e5be5d39",
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业动态",
+    "language": "en",
+    "published": "2026-12-04T13:00:00+00:00",
+    "content_snippet": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+    "title_zh": "AI 失控的最大障碍是算力成本",
+    "summary_zh": "文章指出，阻碍 AI 智能体不受控制地扩散的平凡障碍在于寻找并支付其所需的计算资源。",
+    "key_points": [
+      "计算资源的获取和成本是 AI 扩张的主要制约",
+      "支付能力限制 AI 智能体不受控蔓延"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
