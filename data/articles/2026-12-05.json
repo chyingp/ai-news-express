@@ -117,5 +117,31 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "f46bdc2e5157d9e853b10d8f11693e65",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-04T21:02:42+00:00",
+    "content_snippet": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+    "title_zh": "Apollo Research高管称OpenAI限制独立评估者",
+    "summary_zh": "OpenAI在其实验室设立独立评估者的试点项目遭到抱怨，Apollo Research高管透露评估者正受到限制，引发外界对AI安全测试透明度的担忧。",
+    "key_points": [
+      "Apollo Research高管公开抱怨OpenAI限制独立评估者的访问与工作",
+      "该试点项目旨在由外部机构评估AI模型安全性，但遭遇实施障碍",
+      "事件引发对OpenAI安全承诺透明度与独立审查有效性的质疑"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
