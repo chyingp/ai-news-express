@@ -143,5 +143,78 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "6fe36d49105836a696582e5434706019",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-05T01:29:08+00:00",
+    "content_snippet": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "title_zh": "英伟达在SEC文件中自曝高层管理问题，黄仁勋调查持续",
+    "summary_zh": "英伟达在向美国证券交易委员会提交的文件中，解释季度报告延迟原因时，将问题归咎于公司高层的“基调”，暗示内部管理存在缺陷。",
+    "key_points": [
+      "英伟达将财报延迟归咎于高层管理问题",
+      "公司内部调查持续进行中"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "17f3daa48d3c0884f027ea3635e75237",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-05T00:14:47+00:00",
+    "content_snippet": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "title_zh": "OpenAI年化营收据称稳定在500亿美元",
+    "summary_zh": "报道称OpenAI季度营收增长停滞，但公司解释存在计费问题，且广告收入可能正在改善，其年化营收水平约为500亿美元。",
+    "key_points": [
+      "OpenAI季度营收增长停滞，约为500亿美元年化",
+      "新前沿模型存在计费问题，但广告收入有望改善"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "48d0e0a6dc6f295e7f06d58bd98aac55",
+    "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+    "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-04T22:52:03+00:00",
+    "content_snippet": "Large companies must offer a real person within 15 minutes or schedule a call.",
+    "title_zh": "加州新规：2027年起厌倦聊天机器人的客户可要求转接人工客服",
+    "summary_zh": "美国加州出台新规，要求大型公司从2027年起，必须能在15分钟内为客户提供真人客服，或安排回电服务。",
+    "key_points": [
+      "加州要求大型企业2027年起提供真人客服选项",
+      "须在15分钟内转接或安排回电"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
