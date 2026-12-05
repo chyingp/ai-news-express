@@ -1,0 +1,73 @@
+[
+  {
+    "id": "3a1adfac57c7ca0c401fa9b3de522b33",
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-05T18:51:03+00:00",
+    "content_snippet": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "title_zh": "YouTube 将切断‘完全 AI 生成’曲目的订阅分成",
+    "summary_zh": "YouTube 宣布将停止向完全由 AI 生成的音乐曲目支付订阅收入分成，但并未彻底下架或完全取消这类内容的变现资格。",
+    "key_points": [
+      "YouTube 切断‘完全 AI 生成’音乐的订阅分成",
+      "平台未完全移除或禁止 AI 音乐变现"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "435db3f7d3821f9ad4c506cddb80f062",
+    "title": "Jensen Huang does not recall",
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-05T16:45:11+00:00",
+    "content_snippet": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "title_zh": "黄仁勋不记得了",
+    "summary_zh": "英伟达 CEO 黄仁勋在国会闭门听证会上就问题回答时，说了 138 次‘我不记得了’和 122 次‘我不知道’，引发关注。",
+    "key_points": [
+      "黄仁勋在国会听证中频繁表示‘不记得’",
+      "回应次数达 138 次‘不记得’和 122 次‘不知道’"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "344eb401412d9b45f8ad35a74262d4f1",
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "技术教程",
+    "language": "en",
+    "published": "2026-12-05T15:00:00+00:00",
+    "content_snippet": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]",
+    "title_zh": "如何训练你的机器人：对话 Odyssey CEO Oliver Cameron",
+    "summary_zh": "The Verge 播客采访了 Odyssey 公司 CEO Oliver Cameron，该公司正在构建用于控制真实世界机器人的 AI 世界模型，Cameron 分享了在自动驾驶领域的多年经验。",
+    "key_points": [
+      "Odyssey 构建用于控制机器人的 AI 世界模型",
+      "CEO Oliver Cameron 分享自动驾驶与机器人自动化见解"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  }
+]
