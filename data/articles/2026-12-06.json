@@ -69,5 +69,59 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "00333832e983bb8836a9910c0714a2b7",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-05T20:22:40+00:00",
+    "content_snippet": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "title_zh": "OpenAI和Anthropic称新发现的密码学漏洞“不构成直接威胁”",
+    "summary_zh": "OpenAI和Anthropic发布联合声明，回应近期一项引起联邦安全机构警觉的研究，称所发现的密码学漏洞当前并不构成直接威胁。",
+    "key_points": [
+      "两家公司联合声明称新发现密码学漏洞不构成立即威胁",
+      "该回应针对近期引发联邦安全机构警觉的相关研究",
+      "声明旨在缓解外界对人工智能破解密码的恐慌情绪"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai",
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "e4bb45878045e24af52356a48eaee9bf",
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-05T19:49:32+00:00",
+    "content_snippet": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
+    "title_zh": "OpenAI和Anthropic发现互联网密码学存在“弱点”",
+    "summary_zh": "OpenAI和Anthropic发布联合声明，表示各自独立发现了互联网安全赖以存在的密码学体系中的弱点，并称这些缺陷根植于现有密码系统的数学基础中，已立即向相关部门披露。",
+    "key_points": [
+      "两家公司独立发现互联网密码学数学基础中的固有弱点",
+      "漏洞根植于现有密码系统底层数学，影响深远",
+      "公司称已第一时间向相关机构披露了这些安全缺陷"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "openai",
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
