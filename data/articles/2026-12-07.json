@@ -184,5 +184,73 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "ee1b672d7e8aba2dd33b2a96b9820099",
+    "title": "评测，正在成为端侧AI的“最后一公里”",
+    "url": "https://www.qbitai.com/2026/12/515814.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "zh",
+    "published": "2026-12-07T08:03:39+00:00",
+    "content_snippet": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
+    "title_zh": "评测，正在成为端侧AI的“最后一公里”",
+    "summary_zh": "文章探讨了AI评测角色的演变，指出其已从研发末端的工序，转变为与算力、模型并列的第三种核心产能，尤其在端侧AI领域，评测成为决定产品能否落地的关键环节。",
+    "key_points": [
+      "AI评测升级为与算力、模型并列的核心产能",
+      "评测是端侧AI产品落地的决定性环节"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "af2c22580196149e11e24428b3b2eeb5",
+    "title": "就在周三！MEET2027就要来了！",
+    "url": "https://www.qbitai.com/2026/12/515731.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "zh",
+    "published": "2026-12-07T07:26:50+00:00",
+    "content_snippet": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
+    "title_zh": "就在周三！MEET2027就要来了！",
+    "summary_zh": "这是一则活动预告，提醒读者量子位举办的年度AI科技盛会MEET2027即将于周三开幕，并称其为AI圈不容错过的盛宴。",
+    "key_points": [
+      "量子位主办的MEET2027大会即将于周三举行"
+    ],
+    "importance": 1,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "792713a1fc9be0585cdcfcba1fc15ff0",
+    "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+    "url": "https://www.qbitai.com/2026/12/515753.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "zh",
+    "published": "2026-12-07T07:21:56+00:00",
+    "content_snippet": "还有福利可以领取",
+    "title_zh": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+    "summary_zh": "中国电信正式发布了参数规模达285B的大语言模型，文章对该模型在七个不同应用场景下的性能进行了实地评测，并提及有相关福利可领取。",
+    "key_points": [
+      "中国电信发布285B参数规模的大语言模型",
+      "文章对模型进行了七个场景的实测评估"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
