@@ -557,5 +557,79 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "4200d939acec96e4f38ba6044ccd0f82",
+    "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-08T11:35:34+00:00",
+    "content_snippet": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely [&#8230;]",
+    "title_zh": "《纽约时报》起诉马斯克的 SpaceX 侵犯版权，矛头直指聊天机器人 Grok",
+    "summary_zh": "《纽约时报》在旧金山联邦法院起诉 SpaceX，指控其非法使用该报新闻文章来训练和运营 AI 聊天机器人 Grok，并宣传其为新闻来源。",
+    "key_points": [
+      "《纽约时报》起诉 SpaceX 非法使用其文章训练 Grok",
+      "诉讼称 Grok 被宣传为新闻来源，涉嫌侵犯版权",
+      "此案凸显 AI 训练数据使用与新闻机构间的法律冲突"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "xai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "658230268b4f865418a6f083b2c78bf1",
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "融资收购",
+    "language": "en",
+    "published": "2026-12-08T11:00:00+00:00",
+    "content_snippet": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+    "title_zh": "初创公司 Inco AI 融资 4500 万美元，欲借 AI 代理加速 AI 推理",
+    "summary_zh": "成立仅六个月的初创公司 Inco 获得 4500 万美元融资，其利用 AI 代理技术让其他 AI 运行得更快更便宜，并依靠工程专业知识作为护城河。",
+    "key_points": [
+      "Inco AI 获得 4500 万美元融资，专注于 AI 推理加速",
+      "其核心技术是利用 AI 代理优化其他 AI 的运行效率与成本",
+      "尽管研究免费开放，公司仍视工程实践经验为核心竞争力"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "a8521b89eb4c304786f2c84059470a08",
+    "title": "Why nostalgia and retro tech went mainstream this year",
+    "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "行业动态",
+    "language": "en",
+    "published": "2026-12-08T09:40:15+00:00",
+    "content_snippet": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers.&#160; As befits a streamer whose&#8230;",
+    "title_zh": "为何怀旧与复古科技在今年成为主流",
+    "summary_zh": "文章探讨复古科技兴起现象，以 YouTuber Kari Lawler 为例，她靠摆弄 Commodore Amiga A500 等旧设备吸引了 10 万粉丝，反映了科技领域的怀旧趋势。",
+    "key_points": [
+      "复古科技成为年度文化趋势，吸引大量年轻受众",
+      "YouTuber Kari Lawler 凭借改装旧电脑等设备收获十万粉丝",
+      "现象背后反映了人们对技术发展过快的反思与怀旧情绪"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
