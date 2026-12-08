@@ -460,5 +460,102 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "2c0f9b261deca64d1099fcd5ee4fbb83",
+    "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+    "url": "https://www.qbitai.com/2026/12/515954.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "zh",
+    "published": "2026-12-08T05:59:40+00:00",
+    "content_snippet": "87美元搓出复杂3D大作",
+    "title_zh": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+    "summary_zh": "报道称GPT-6.3与Sonnet 5.6等新一代基础模型疑似提前泄露或曝光，引发社区对基座模型加速迭代的讨论。",
+    "key_points": [
+      "GPT-6.3和Sonnet 5.6疑似提前泄露",
+      "基础模型竞争白热化，迭代速度加快",
+      "低成本生成复杂3D内容成为新焦点"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [
+      "openai",
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "0867fb4b999d3f0e3947cc55675a472d",
+    "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+    "url": "https://www.qbitai.com/2026/12/515936.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "zh",
+    "published": "2026-12-08T02:58:28+00:00",
+    "content_snippet": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+    "title_zh": "当算力狂奔，谁来调度数据中心的“算电热冷”？",
+    "summary_zh": "本文探讨数据中心面临的算力、电力、散热与制冷协同调度挑战，介绍光合智能物理AI引擎如何重构算力基础设施的确定性。",
+    "key_points": [
+      "数据中心需协同调度算力、电力、散热与制冷",
+      "光合智能物理AI引擎提升基础设施确定性"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "bad664b3eeffce634903976ac90022fa",
+    "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+    "url": "https://www.qbitai.com/2026/12/515914.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "zh",
+    "published": "2026-12-08T02:50:12+00:00",
+    "content_snippet": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+    "title_zh": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+    "summary_zh": "OmAI联汇发布端侧原生多模态决策模型VLX-Decide，旨在为物理AI提供完整的端侧通用大脑基础。",
+    "key_points": [
+      "OmAI发布端侧多模态决策模型VLX-Decide",
+      "模型面向物理AI，构建端侧通用大脑底座"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "42fb9569864115a41b081f9cb17118e7",
+    "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+    "url": "https://www.qbitai.com/2026/12/515891.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "zh",
+    "published": "2026-12-08T01:01:02+00:00",
+    "content_snippet": "做出“影像云平台+大模型”长期运营新模式",
+    "title_zh": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+    "summary_zh": "讯飞医疗的影像大模型在1万例未公开病例盲测中取得第一名，登顶哈佛ReXrank排行榜，并探索影像云平台与大模型结合的长期运营模式。",
+    "key_points": [
+      "讯飞医疗影像大模型在哈佛ReXrank盲测中夺冠",
+      "测试基于1万例未公开病例",
+      "探索影像云平台与大模型结合的长期运营模式"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
