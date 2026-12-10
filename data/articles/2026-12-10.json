@@ -820,5 +820,103 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "16abac137976c0a5659171bd3abbc0ed",
+    "title": "I wore Google’s trendy new AI glasses for a week",
+    "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-10T14:00:00+00:00",
+    "content_snippet": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top [&#8230;]",
+    "title_zh": "我佩戴谷歌新款AI眼镜一周的体验",
+    "summary_zh": "The Verge作者在纽约公共图书馆外测试了谷歌Android XR眼镜，通过Gemini AI助手获得附近咖啡馆推荐。文章分享了佩戴该设备一周的真实使用感受。",
+    "key_points": [
+      "记者实测谷歌Android XR眼镜与Gemini助手的日常互动",
+      "眼镜可提供基于位置的实时AI推荐服务",
+      "产品面向消费市场，融合时尚品牌设计"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "849ecc6332303d186f24b31b55c38d71",
+    "title": "Honoring human rights defenders",
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "source": "OpenAI Blog",
+    "source_zh": "OpenAI 官方博客",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-10T14:00:00+00:00",
+    "content_snippet": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "title_zh": "OpenAI发布人权捍卫者AI安全资源指南",
+    "summary_zh": "在人权日，OpenAI发布面向人权捍卫者的AI使用安全指南，包括账户安全、数据管理及问题报告等资源，帮助他们在工作中安全使用AI技术。",
+    "key_points": [
+      "OpenAI为人权捍卫者提供AI安全使用指南",
+      "资源涵盖账户保护、数据隐私和风险报告机制"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "98d7fe7a6fe1223dd0ca7e8987c66226",
+    "title": "The Download: An AI doomsday forecast and the end of gas stations",
+    "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-10T13:10:00+00:00",
+    "content_snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,&#8230;",
+    "title_zh": "AI末日预言与加油站终结——本日科技要闻",
+    "summary_zh": "MIT科技评论回顾了AI Futures Project于2025年4月发布的报告《AI 2027》，该报告曾预言AI将在2030年前带来灾难，文章评估了该预言的当前进展。",
+    "key_points": [
+      "回顾报告《AI 2027》对AI在2030年前引发灾难的预言",
+      "评估该末日预测在当下的准确性与进展"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "ad2b6a1baae9dc31a6cdf208c705c60a",
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "融资收购",
+    "language": "en",
+    "published": "2026-12-10T13:00:00+00:00",
+    "content_snippet": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+    "title_zh": "Palantir前员工创立的AI编码公司估值达13.5亿美元",
+    "summary_zh": "由Palantir前员工创立的Conduct公司，专注于AI驱动的企业软件现代化，半年内估值增长4.5倍至13.5亿美元，填补了现有AI编码工具的空白。",
+    "key_points": [
+      "Conduct公司估值半年内跃升至13.5亿美元",
+      "主攻AI驱动的企业软件现代化，补足现有工具短板",
+      "创始团队来自数据公司Palantir"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
