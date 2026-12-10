@@ -1,0 +1,778 @@
+[
+  {
+    "id": "0f99115488d4b6bbca74ff232332c93a",
+    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-09T23:19:04+00:00",
+    "content_snippet": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [&#8230;]",
+    "title_zh": "OpenAI 披露 ChatGPT 新干预措施：防范涉暴力风险对话",
+    "summary_zh": "OpenAI 发布了 ChatGPT 的新安全防护措施，针对持续且异常关注暴力的对话，系统将自动发出警告、终止对话并暂停用户账户访问。测试显示启用保护后相关账户的危害性行为减少了43%。",
+    "key_points": [
+      "ChatGPT 新增自动化警告、终止对话和暂停账户等干预手段",
+      "针对持续且异常关注暴力内容的对话进行防范",
+      "测试中启用保护的账户有害行为减少43%"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "417ee2cd32e6a701d0c5a06d009fa2f1",
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "融资收购",
+    "language": "en",
+    "published": "2026-12-09T22:19:32+00:00",
+    "content_snippet": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+    "title_zh": "AI 药物发现初创公司 Valkai 获红杉、a16z 等投资，估值达 15 亿美元",
+    "summary_zh": "由 29 岁创始人 Vignesh Rajendran 领导的 AI 药物发现初创公司 Valkai 宣布完成 B 轮融资，公司估值达到 15 亿美元。该公司成立仅约两年。",
+    "key_points": [
+      "Valkai 完成 B 轮融资，估值 15 亿美元",
+      "投资方包括红杉、Index 和 a16z 等顶级风投",
+      "公司成立仅两年，由 29 岁的创始人领导"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "3aa99fc046692875c5d769f37f5390f3",
+    "title": "Microsoft finally addresses years of complaints about Windows Search",
+    "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-09T22:18:23+00:00",
+    "content_snippet": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+    "title_zh": "微软终于解决 Windows 搜索多年来的用户抱怨",
+    "summary_zh": "Windows 11 的任务栏搜索功能终于移除了饱受诟病的 WebView2 外壳和预览窗格，以提升性能和用户体验，回应了多年的用户反馈。",
+    "key_points": [
+      "Windows 11 搜索移除 WebView2 外壳和预览窗格",
+      "此举旨在解决长期存在的性能与体验问题",
+      "属于 Windows 系统的常规更新优化"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "microsoft"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "2c9b8bcdec5a0bb07c40c5cd8cfb7004",
+    "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+    "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-09T21:49:28+00:00",
+    "content_snippet": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
+    "title_zh": "美国儿科医生建议：在麻疹高发期婴儿需额外接种疫苗",
+    "summary_zh": "由于麻疹疫情肆虐，美国儿科医生建议在某些情况下，为 6 至 11 个月大的婴儿额外接种一剂“零号”麻疹疫苗以加强防护。",
+    "key_points": [
+      "建议高风险地区 6-11 个月婴儿接种额外麻疹疫苗",
+      "该建议因美国麻疹疫情持续爆发而提出"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "fb9402ac21b8dfd079d94d4446a8d063",
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "融资收购",
+    "language": "en",
+    "published": "2026-12-09T21:17:22+00:00",
+    "content_snippet": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+    "title_zh": "World Mechanics 获 3000 万美元融资，深入探究驱动机器人的 AI",
+    "summary_zh": "新实验室 World Mechanics 启动并宣布获得 3000 万美元融资，目标是深入研究神经网络，以理解生成式 AI 如何认知物理世界，从而推动机器人技术发展。",
+    "key_points": [
+      "World Mechanics 启动并获 3000 万美元融资",
+      "研究方向是解析生成式 AI 如何理解物理世界",
+      "旨在推动机器人技术的底层认知突破"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "8f5c5dc5a2eca4e7a7b212310512b149",
+    "title": "Google will spin up quantum computer at MIT in 2028",
+    "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-09T20:36:12+00:00",
+    "content_snippet": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
+    "title_zh": "谷歌 2028 年将在麻省理工学院部署量子计算机",
+    "summary_zh": "谷歌计划于 2028 年在麻省理工学院（MIT）构建并运营一台量子计算机，MIT 将为此支付一笔未公开的费用，旨在推动学术量子计算研究。",
+    "key_points": [
+      "谷歌 2028 年将在 MIT 部署并运营量子计算机",
+      "MIT 支付未公开费用以获取使用权限",
+      "合作旨在推进学术界的量子计算研究"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "b424e251acd50131d5485a6ccadacecc",
+    "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
+    "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-09T20:25:04+00:00",
+    "content_snippet": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
+    "title_zh": "美国最高法院 9 比 0 裁定助力用户对抗视频隐私侵权",
+    "summary_zh": "美国最高法院以 9 比 0 的票数做出有利于消费者的裁决，扩大了对 1988 年《视频隐私保护法》的解释，即使用户未购买视频也可依据该法起诉视频公司。",
+    "key_points": [
+      "最高法院一致裁定扩大《视频隐私保护法》适用范围",
+      "用户未购买视频也可起诉视频公司泄露隐私",
+      "该裁决为消费者对抗隐私侵权提供了法律基础"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "e812542416b37d6c3e19b441a165a137",
+    "title": "AI’s Jevons paradox may be losing steam",
+    "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-09T20:04:30+00:00",
+    "content_snippet": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+    "title_zh": "AI 的杰文斯悖论热潮或逐渐消退",
+    "summary_zh": "Citadel 证券和金融平台 Ramp 的研究指出，曾支撑 AI 基础设施投资狂潮的杰文斯悖论正出现裂痕，AI 的需求增长可能无法长期跟上其算力成本的下降速度。",
+    "key_points": [
+      "研究认为支撑 AI 基础设施投资热潮的杰文斯悖论出现裂痕",
+      "AI 成本下降带来的需求井喷可能难以持续",
+      "该观点挑战了巨额 AI 算力投资的合理性"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "e615d10a2a8ef382afc2e4f32135b8d8",
+    "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+    "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-09T19:50:20+00:00",
+    "content_snippet": "Has the sleeping giant of the US space industry finally awoken?",
+    "title_zh": "新格伦号灾难性失败似乎彻底改变了蓝色起源",
+    "summary_zh": "蓝色起源的新格伦号火箭发射失败对该公司的战略和文化造成了巨大冲击，外界观察认为这家曾经的“沉睡巨人”可能因此被唤醒并迎来转型。",
+    "key_points": [
+      "新格伦号火箭发射失败对蓝色起源产生重大影响",
+      "公司文化和发展战略可能因此次失败而转型"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "bfbcae96ae4c488bb27aad35b1cd588a",
+    "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+    "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-09T19:00:00+00:00",
+    "content_snippet": "Anthropic is also releasing a curated page of public artifacts.",
+    "title_zh": "Claude 新探索页面：可查找同事创建的 Artifacts",
+    "summary_zh": "Anthropic 为其 AI 助手 Claude 推出了新的探索页面，用户可在此查找同事创建的 Artifacts，该公司还同步发布了一个精选的公共 Artifacts 页面。",
+    "key_points": [
+      "Anthropic 推出 Claude 探索页，方便团队内部查找 Artifacts",
+      "同步发布精选公共 Artifacts 页面以展示创作"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "87ccef82958f036e26ea39c0068a3387",
+    "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+    "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-09T18:20:18+00:00",
+    "content_snippet": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed [&#8230;]",
+    "title_zh": "Cloudflare CEO 的比特币安全警告引发 X 平台加密社区对抗",
+    "summary_zh": "Cloudflare CEO Matthew Prince 在 X 平台上暗示比特币存在安全漏洞，引发加密社区的强烈反弹。争论源于他对一位抨击比特币持有者的用户帖文进行了引用转发。",
+    "key_points": [
+      "Cloudflare CEO 引用推文，暗示比特币存在安全漏洞",
+      "此举引发加密社区广泛抗议和对抗",
+      "事件在 X 平台演变为 Crypto 与 Cloudflare 之间的论战"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "0eb598ac6516810c9aaf433c16a12261",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "source": "OpenAI Blog",
+    "source_zh": "OpenAI 官方博客",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-09T18:00:00+00:00",
+    "content_snippet": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "title_zh": "OpenAI 与 Moonshot 合作，为 ChatGPT 引入暴力伤害预防干预",
+    "summary_zh": "OpenAI 与 Moonshot 合作，在 ChatGPT 中强化安全保障机制，通过聊天内警告和临时账户暂停等早期干预措施，帮助预防与暴力相关的伤害。",
+    "key_points": [
+      "OpenAI 与 Moonshot 合作增强 ChatGPT 安全防护",
+      "新增聊天内警告和临时账户限制等干预手段",
+      "旨在提前预防潜在的暴力伤害风险"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai",
+      "moonshot"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "b8d14f3ab0395aa50c37ecdcf7aa575d",
+    "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+    "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-09T17:57:19+00:00",
+    "content_snippet": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
+    "title_zh": "柯达复兴微缩胶片生产，提供可保存 500 年的模拟备份",
+    "summary_zh": "柯达重启微缩胶片生产，作为一种应对网络攻击和数字数据丢失风险的模拟备份方案。该介质声称可保存长达 500 年，提供可靠的离线存档能力。",
+    "key_points": [
+      "柯达重启微缩胶片生产，应对数字风险",
+      "保存寿命长达 500 年，保障长期数据安全",
+      "提供离线模拟备份，防范网络攻击和丢失"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "b88e36a4de53746b39a3adb9f478bac8",
+    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-09T17:50:19+00:00",
+    "content_snippet": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+    "title_zh": "谷歌发布 AI 代理‘minis’，Meta 的 Muse 同时登陆 Messenger",
+    "summary_zh": "谷歌推出 AI 代理新产品，Meta 则将 AI 助手 Muse 扩展到 Messenger 应用，使用户无需下载独立应用，在其熟悉的聊天界面即可使用 AI 功能。",
+    "key_points": [
+      "谷歌发布名为‘minis’的新 AI 代理产品",
+      "Meta 的 AI 助手 Muse 整合进 Messenger 应用",
+      "此举旨在降低使用门槛，拓展用户覆盖范围"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "google",
+      "meta"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "a9db8aea93b736660cbd14f332d7c2a5",
+    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+    "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-09T17:47:47+00:00",
+    "content_snippet": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+    "title_zh": "ChatGPT 再次登顶美国苹果应用商店免费 iPhone 应用榜首",
+    "summary_zh": "ChatGPT 在苹果应用商店美国区重回免费 iPhone 应用下载量首位，紧随其后的是 Google Gemini、TikTok 等热门应用。",
+    "key_points": [
+      "ChatGPT 在美国 iOS 免费榜下载量位居第一",
+      "Google Gemini、TikTok 等应用紧随其后",
+      "榜单显示出 AI 聊天应用的强劲需求"
+    ],
+    "importance": 3,
+    "is_breaking": true,
+    "companies": [
+      "openai",
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "b7caaf002116c375fd95250edcc8a5d8",
+    "title": "The transition to post-quantum cryptography is urgent but confusing",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-09T17:34:17+00:00",
+    "content_snippet": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some [&#8230;]",
+    "title_zh": "向后量子密码学过渡：紧迫而混乱的挑战",
+    "summary_zh": "转向抗量子计算破解的密码学已成当务之急，美国安局和科技巨头均发出警告。然而，从算法选择到基础设施更新，整个过渡过程充满了混乱和挑战，威胁着现有互联网的安全基础。",
+    "key_points": [
+      "NSA 和科技巨头敦促加速迁移至后量子密码学",
+      "过渡过程面临算法、标准、部署等多重混乱",
+      "现有互联网安全基础面临量子计算破解威胁"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "google",
+      "microsoft"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "f5ab0709f551307a1976a6c5b72afe8c",
+    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "融资收购",
+    "language": "en",
+    "published": "2026-12-09T17:00:00+00:00",
+    "content_snippet": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+    "title_zh": "曾将 Fig 卖给亚马逊的创始人融资 4100 万，将氛围编程带入企业",
+    "summary_zh": "Hercules 公司完成 4100 万美元融资，由 General Catalyst 和 a16z 领投，旨在帮助企业用 AI 生成的定制应用取代现成软件，推动低代码的氛围编程模式进入商业领域。",
+    "key_points": [
+      "创始人曾将 Fig 出售给亚马逊，现创立 Hercules",
+      "获 a16z 和 General Catalyst 4100 万美元投资",
+      "目标是用 AI 生成定制应用替代企业现成软件"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "amazon"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "9bb516bc3c05d0a6b568c57ddeedcb4c",
+    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+    "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "融资收购",
+    "language": "en",
+    "published": "2026-12-09T16:30:00+00:00",
+    "content_snippet": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+    "title_zh": "亿万富翁投资者押注亚利桑那州成为下一个 AI 数据中心热点",
+    "summary_zh": "Chamath Palihapitiya 等投资者押注数亿美元，认为亚利桑那州将因电力限制和土地反对等因素影响其他地区，而崛起为新的美国人工智能基础设施枢纽。",
+    "key_points": [
+      "投资者对亚利桑那州 AI 数据中心进行巨额押注",
+      "电力限制和社区反对阻碍了其他地区的发展",
+      "亚利桑那被视为美国下一个 AI 基础设施热点"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "329092bf245ef17d77fb327ef1469c56",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "source": "OpenAI Blog",
+    "source_zh": "OpenAI 官方博客",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-09T16:00:00+00:00",
+    "content_snippet": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "title_zh": "马自达携手 OpenAI，用 Astra 重新构想汽车设计",
+    "summary_zh": "马自达与 OpenAI 合作，探索使用 AI 代理 Astra 进行汽车设计，通过仿真模拟测试碰撞部件、改善空气动力学，并为未来研究提供信息。",
+    "key_points": [
+      "马自达运用 OpenAI 的 Astra 进行汽车设计研发",
+      "利用 AI 仿真测试碰撞和空气动力学性能",
+      "探索 AI 在物理设计与模拟改进中的潜力"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "51100067f385dfc32f34af3aac83aca2",
+    "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+    "url": "https://www.qbitai.com/2026/12/516225.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-12-09T15:49:30+00:00",
+    "content_snippet": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+    "title_zh": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+    "summary_zh": "一家成立仅半年的中国灵巧手初创公司在迪拜爆火，其高端腱绳驱动灵巧手技术显示出物理 AI 竞争中硬件实力的重要性，打破了少数玩家的市场格局。",
+    "key_points": [
+      "中国灵巧手初创公司仅成立半年即在迪拜走红",
+      "掌握高端腱绳驱动技术，成为赛道黑马",
+      "突显物理 AI 领域硬件实力的关键作用"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "c45a641fbceb46f889c318115313be13",
+    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "融资收购",
+    "language": "en",
+    "published": "2026-12-09T15:25:26+00:00",
+    "content_snippet": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+    "title_zh": "AgentPhone 融资 450 万美元，为 AI 智能体配备专属电话号码",
+    "summary_zh": "YC 支持的初创公司 AgentPhone 获 450 万美元融资，其技术可让 AI 智能体自主注册电话号码，并在多个消息平台上进行通信。",
+    "key_points": [
+      "AgentPhone 让 AI 智能体能自主获取并使用电话号码",
+      "融资 450 万美元，用于支持跨平台 AI 通信",
+      "由 Y Combinator 孵化"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "05e5112ed51facf221228d63e4f543d4",
+    "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+    "url": "https://www.qbitai.com/2026/12/516214.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-12-09T15:22:15+00:00",
+    "content_snippet": "白菜价满血MiniMax H3",
+    "title_zh": "秘塔实现 AI 视频生成成本降至 1 分钱/秒，15 秒 2K 大片仅需 2 毛",
+    "summary_zh": "秘塔将 AI 视频生成价格降至极低，每秒成本仅 1 分钱，生成 15 秒 2K 视频只需 2 毛钱，大幅降低使用门槛。",
+    "key_points": [
+      "AI 视频生成成本降至每秒 1 分钱",
+      "15 秒 2K 高清视频生成仅需 0.2 元",
+      "大幅降低 AI 视频创作成本和门槛"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "minimax"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "61ca92620f02df397d53b55985a2a21a",
+    "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+    "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-09T14:58:49+00:00",
+    "content_snippet": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.",
+    "title_zh": "士兵利用委内瑞拉突袭行动在 Polymarket 下注获利 40 万美元，将受审",
+    "summary_zh": "一名美国特种部队士兵因在军事突袭行动前于预测市场 Polymarket 下注获利 40 万美元，被指控内幕交易，即将接受审判。",
+    "key_points": [
+      "士兵利用军事行动内幕信息在预测市场获利",
+      "面临内幕交易指控，案件进入审判阶段",
+      "涉及区块链预测平台 Polymarket"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "8bffa89bb46d6363f3b15d7211811208",
+    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-09T14:54:05+00:00",
+    "content_snippet": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;",
+    "title_zh": "里程碑报告预测 2030 年 AI 末日，我们核查其预测进度",
+    "summary_zh": "MIT 技术评论跟进“AI 2027”报告，该报告由前 OpenAI 研究员领衔，详细预测了 AI 近期发展轨迹及潜在灾难性风险，文章检查其预测是否准确。",
+    "key_points": [
+      "“AI 2027”报告详细预测了 AI 发展及潜在风险",
+      "报告由前 OpenAI 研究员 Daniel Kokotajlo 领导撰写",
+      "文章核查该报告多项预测的兑现情况"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "1b0c74f53380c1b12e153fb6c4436ea1",
+    "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+    "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-09T14:30:00+00:00",
+    "content_snippet": "Google has launched its own breed of cute little AI helpers.",
+    "title_zh": "谷歌推出 Gemini Minis，一组包括 Dots 和 Muse 在内的可爱工作助手",
+    "summary_zh": "谷歌发布了自家培育的可爱 AI 助手系列 Gemini Minis，例如 Dots 和 Muse，旨在帮助用户处理工作任务。",
+    "key_points": [
+      "谷歌发布 Gemini Minis 系列可爱 AI 助手",
+      "助手名称包括 Dots 和 Muse，定位为工作助理",
+      "旨在以更亲民形象融入日常工作流"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "6d6b79feb0c6515181c3424f727c7aef",
+    "title": "Google is rolling out its Gemini AI agent for work",
+    "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-09T14:30:00+00:00",
+    "content_snippet": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning [&#8230;]",
+    "title_zh": "谷歌在全球推出工作型 Gemini AI 智能体",
+    "summary_zh": "谷歌面向全球推出专注于工作的 Gemini AI 智能体，可在 Workspace 和 Slack 等应用中执行任务，并支持创建自定义“Minis”智能体供个人或团队使用。",
+    "key_points": [
+      "工作型 AI 智能体全球推出，可执行跨应用任务",
+      "深度集成 Google Workspace 及 Slack 等服务",
+      "支持创建个性化“Minis”AI 智能体"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "a91e220e52c2a06be080ada719a8e1df",
+    "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+    "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-09T14:00:00+00:00",
+    "content_snippet": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+    "title_zh": "亚马逊粉色小装置偷听对话四天，隐私问题引担忧",
+    "summary_zh": "TechCrunch 报道亚马逊的粉色 AI 设备 Bee Eclipse 为常开监听设备，在测试中持续记录四周对话，加剧了公众对隐私侵犯的忧虑。",
+    "key_points": [
+      "亚马逊 Bee Eclipse 为常开式 AI 监听设备",
+      "测试中持续四天偷听周围所有人对话",
+      "引发对 AI 消费硬件隐私问题的广泛担忧"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "amazon"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "d59558e8fe604c517def54cb6c9c45f6",
+    "title": "The Download: AI maps the world, and reverse game theory",
+    "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-09T13:10:00+00:00",
+    "content_snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into&#8230;",
+    "title_zh": "下载：AI 绘制世界地图与逆向博弈论",
+    "summary_zh": "《MIT 技术评论》每日通讯介绍了两大话题：《精灵宝可梦 Go》开发商 Niantic 发布能通过照片构建真实世界的大模型，以及逆向博弈论研究。",
+    "key_points": [
+      "Niantic 发布可将照片转成真实世界地图的大模型 Vega",
+      "通讯还探讨了逆向博弈论的最新研究",
+      "展示了 AI 在空间建模和决策领域的应用"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "2c22e0b74ec64acc7ee8bc996842cdd2",
+    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+    "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "融资收购",
+    "language": "en",
+    "published": "2026-12-09T12:00:00+00:00",
+    "content_snippet": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &#8220;We told him stay stealth [&#8230;]",
+    "title_zh": "Reflection Robotics 新模型旨在一举解决电子制造难题",
+    "summary_zh": "Reflection Robotics 获 1200 万美元种子轮融资，旨在训练一种能快速学习执行精密任务的深度学习模型，以一次成型方式革新电子制造业。",
+    "key_points": [
+      "获得 1200 万美元种子轮融资，由 Cota Capital 等领投",
+      "开发可快速学习精密操作的深度学习制造模型",
+      "目标是通过一次性设置解决电子组装任务"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "19849e0f9b3d6570719c9006e9afde30",
+    "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-09T12:00:00+00:00",
+    "content_snippet": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across [&#8230;]",
+    "title_zh": "纽约州长称利用 AI 完成了超过 500 项改革",
+    "summary_zh": "纽约州州长凯西·霍楚宣布借助人工智能进行了数百项监管改革，大幅削减官僚流程，并预告将有更多变革。",
+    "key_points": [
+      "纽约州利用 AI 在数十个机构推行 500 多项改革",
+      "旨在削减行政繁文缛节和官僚程序",
+      "未来还将推出更多由 AI 驱动的改革措施"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "99794fca5ead4b9815407e2176a3a38b",
+    "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+    "url": "https://www.qbitai.com/2026/12/516191.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "zh",
+    "published": "2026-12-09T10:24:25+00:00",
+    "content_snippet": "技术闭环始终取决于核心业务场景。",
+    "title_zh": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+    "summary_zh": "文章探讨了AI for Science（AI4S）趋势下，传统超算与智算融合的必要性，并介绍了太初元碁在相关领域的观点与实践。",
+    "key_points": [
+      "AI for Science升温，推动传统超算与智能计算深度融合",
+      "太初元碁在MEET2027大会上分享技术闭环需结合核心业务场景的观点"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  }
+]
