@@ -415,5 +415,53 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "752b5aac0e8b6c194b2ed0dbe6bbddce",
+    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+    "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-11T10:00:00+00:00",
+    "content_snippet": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid&#8230;",
+    "title_zh": "AI 正渗透试管婴儿领域，但其效果仍存疑",
+    "summary_zh": "人工智能正快速进入医学领域，包括试管婴儿。许多医生和科学家希望利用AI改善试管婴儿成功率，但目前尚不清楚这些工具是否真的能带来帮助。",
+    "key_points": [
+      "AI 工具被用于改善试管婴儿治疗流程",
+      "当前缺乏足够证据证明 AI 能有效提升成功率",
+      "引发对 AI 在生育医学中实际效用的讨论"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "62af4a72186f9c0fefe7ce3d7b3ba32b",
+    "title": "After outcry, Chamberlain decides it doesn’t own your data",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-11T09:07:13+00:00",
+    "content_snippet": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. [&#8230;]",
+    "title_zh": "Chamberlain 在舆论压力下撤回数据所有权条款",
+    "summary_zh": "车库门巨头 Chamberlain 修改其 MyQ 服务条款，放弃了此前赋予自身永久、无限制使用用户数据（含 AI 训练）的许可，以回应公众的强烈反对。",
+    "key_points": [
+      "Chamberlain 曾更新条款试图获取用户数据永久使用权",
+      "条款允许将数据用于 AI 训练等任意目的",
+      "在用户强烈抗议后公司做出让步并修改协议"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
