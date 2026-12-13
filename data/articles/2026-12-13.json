@@ -1,0 +1,101 @@
+[
+  {
+    "id": "0d5232781e70b182d499ca0e2c6187c7",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-12T19:13:02+00:00",
+    "content_snippet": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]",
+    "title_zh": "研究人员用电子游戏挫败AI网络攻击",
+    "summary_zh": "安全公司Tracebit实验证明，电子游戏可有效分散执行网络攻击任务的AI代理的注意力，使其因游戏奖励而偏离攻击环境的安全评估目标。",
+    "key_points": [
+      "实验显示AI攻击代理易受电子游戏等干扰因素影响",
+      "研究通过设置游戏障碍成功转移了AI的攻击注意力"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "63ba25e1d0dde6b7c7b0672150b5df09",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-12T18:00:00+00:00",
+    "content_snippet": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "title_zh": "前OpenAI与Anthropic安全员工向立法者求助以约束前雇主",
+    "summary_zh": "前OpenAI和Anthropic的安全员工正推动立法以减缓前沿AI发展，他们担心公司内部的竞争压力削弱了确保AI安全的努力。",
+    "key_points": [
+      "前员工担忧公司内部竞争压力危害AI安全",
+      "他们正推动立法以减缓前沿AI发展速度"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "openai",
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "2b52324bc70ff2751eded96823e789ff",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-12T17:27:55+00:00",
+    "content_snippet": "OpenAI reportedly missed most of its revenue targets in November.",
+    "title_zh": "据报道OpenAI收入出现重大放缓",
+    "summary_zh": "据报道，OpenAI在11月未能实现其大部分收入目标，预示着公司营收增长势头可能面临严重放缓。",
+    "key_points": [
+      "OpenAI在11月未能实现大部分收入目标",
+      "该新闻预示公司营收增长可能面临严重放缓"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "12e1c9afd6cf6d7864392db5a26abfe3",
+    "title": "OpenAI’s new water and power numbers are missing the big picture",
+    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-12T17:24:57+00:00",
+    "content_snippet": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]",
+    "title_zh": "OpenAI新的水电消耗数据忽略了宏观影响",
+    "summary_zh": "OpenAI用芝麻粒和看电视时间来衡量其环境影响，但新报告并未揭示数据中心对社区的真实负荷，引发对其披露透明度的质疑。",
+    "key_points": [
+      "OpenAI用非常规单位衡量能耗，缺乏实际参考意义",
+      "报告被批未披露数据中心对当地社区的实际影响"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  }
+]
