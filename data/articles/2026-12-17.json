@@ -288,5 +288,55 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "8af16e2ba82b5375db380e887c410ac4",
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-16T20:48:54+00:00",
+    "content_snippet": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+    "title_zh": "美国州检察长称无需新法即可遏制前沿AI发展",
+    "summary_zh": "四位美国州检察长援引长期的过失、公害等现有法律来阻止潜在危险的前沿AI发展，而非等待立法者通过新的安全法规。",
+    "key_points": [
+      "州检察长利用现有法律遏制危险AI开发",
+      "避免等待新AI安全法规的漫长立法过程",
+      "援引过失和公害等传统法律原则作为依据"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "f0c8861f0b63ce061b16be2f06840a0d",
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-16T20:38:07+00:00",
+    "content_snippet": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+    "title_zh": "Muse应用登陆Meta AI智能眼镜，面向美国用户",
+    "summary_zh": "此次升级让佩戴者能够访问Muse的互联应用和服务、跨设备持续对话，并使用自定义唤醒词。",
+    "key_points": [
+      "Muse应用正式登陆美国市场的Meta AI智能眼镜",
+      "支持跨设备持续对话和自定义唤醒词功能",
+      "用户可访问Muse的互联应用与服务生态"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "meta"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
