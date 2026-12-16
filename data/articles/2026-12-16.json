@@ -762,5 +762,221 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "22c18b56137e5426426aeaa374f3d912",
+    "title": "Photoshop and Lightroom will let you disable generative AI",
+    "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-16T15:45:27+00:00",
+    "content_snippet": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency [&#8230;]",
+    "title_zh": "Photoshop 和 Lightroom 将允许用户禁用生成式 AI 功能",
+    "summary_zh": "Adobe 宣布在 Creative Cloud 应用中推出新设置，允许用户在 Photoshop 和 Lightroom 中完全关闭所有生成式 AI 功能，以回应摄影师对图像真实性的担忧。",
+    "key_points": [
+      "Adobe 为回应创作者担忧，允许禁用生成式 AI",
+      "新设置将关闭 Photoshop 和 Lightroom 中的生成式填充等功能",
+      "此举旨在解决摄影师对图像真实性的质疑"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "a82216f2f3c17899b81d5efc5d7a8a1f",
+    "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+    "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "行业动态",
+    "language": "en",
+    "published": "2026-12-16T14:10:00+00:00",
+    "content_snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;",
+    "title_zh": "互联网的机器人接管与 AI @ Work 的推出",
+    "summary_zh": "本期《The Download》探讨了数据证实的互联网机器人泛滥现象，并介绍了新的 AI @ Work 栏目，聚焦人工智能在职场中的影响与应用。",
+    "key_points": [
+      "数据证实互联网活动主要由机器人构成",
+      "推出关注 AI 职场应用的 AI @ Work 栏目"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "e6e5333c2bf5fb57e42ffef9cc60cd48",
+    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-16T14:00:00+00:00",
+    "content_snippet": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+    "title_zh": "Adobe 将允许 Photoshop 和 Lightroom 用户关闭生成式 AI",
+    "summary_zh": "Adobe 为响应摄影师对 AI 编辑工具和图像真实性的投诉，将增加一项新设置，允许用户在 Photoshop 和 Lightroom 中关闭生成式填充等 AI 功能。",
+    "key_points": [
+      "Adobe 允许用户在两个核心产品中关闭生成式 AI",
+      "功能变更直接回应摄影师对图像真实性的担忧"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "2d1e65c598c2fa836cccf23892c4b710",
+    "title": "Modernizing enterprise infrastructure for AI",
+    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "行业动态",
+    "language": "en",
+    "published": "2026-12-16T13:30:00+00:00",
+    "content_snippet": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
+    "title_zh": "为 AI 时代现代化改造企业基础设施",
+    "summary_zh": "企业 IT 正重新评估云优先策略，由于将关键业务系统迁移至云端时遇到的挑战，许多公司寻求将 AI 等新工作负载保留在本地或更靠近本地的位置。",
+    "key_points": [
+      "企业 IT 策略从云优先转向更平衡的混合模式",
+      "IT 领导者希望将关键业务系统和 AI 工作负载靠近本地"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "8a06617f51dcbe0512a1f2dca64dc3c6",
+    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-16T13:13:06+00:00",
+    "content_snippet": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies [&#8230;]",
+    "title_zh": "美国多州起诉 AI 巨头，试图叫停“极度危险”的 AI 开发",
+    "summary_zh": "四个州联合起诉 OpenAI、Anthropic、谷歌、Meta 和 SpaceX 等公司，以公共安全受威胁为由，试图阻止它们开发日益强大的 AI 模型。",
+    "key_points": [
+      "多州起诉 OpenAI、谷歌、Meta 等 AI 巨头",
+      "诉讼旨在以公共安全为由叫停前沿 AI 模型开发",
+      "指控 AI 开发活动具有“极度危险性”"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [
+      "openai",
+      "anthropic",
+      "google",
+      "meta"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "3ea8d0915c9682820254f96a2604a53d",
+    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-16T13:00:00+00:00",
+    "content_snippet": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's [&#8230;]",
+    "title_zh": "ChatGPT 的 Skydive 功能：AI 计算机未来的大胆构想",
+    "summary_zh": "ChatGPT 推出的 Skydive 语音控制模式响应迅速且精准，几乎像一位无形的得力助手，彻底改变了作者对语音交互技术的负面看法。",
+    "key_points": [
+      "ChatGPT Skydive 语音模式响应快、表现惊人",
+      "该功能展示了未来 AI 计算机的交互愿景"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "331df55f125fce4f3338dedbf124b7f2",
+    "title": "Making data security an advantage in the AI era",
+    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "技术教程",
+    "language": "en",
+    "published": "2026-12-16T13:00:00+00:00",
+    "content_snippet": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.&#8230;",
+    "title_zh": "在 AI 时代将数据安全转化为优势",
+    "summary_zh": "随着企业扩大 AI 应用并面临后量子加密要求，如何在充分利用数据价值的同时确保安全性，成为它们面临的核心挑战。",
+    "key_points": [
+      "AI 应用扩大与后量子加密要求带来数据管理新挑战",
+      "企业需在利用数据与确保安全之间找到平衡"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "58ac13bfbd1498380f677ac4369ab90c",
+    "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+    "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业动态",
+    "language": "en",
+    "published": "2026-12-16T12:15:53+00:00",
+    "content_snippet": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+    "title_zh": "ChatGPT 帮男子对抗 Airbnb，但他用 AI 的方式可能让他付出代价",
+    "summary_zh": "一名堪萨斯州男子利用 ChatGPT 等 AI 工具与 Airbnb 打官司，但因不当使用（可能涉及向 AI 泄露机密证据）而面临法律制裁。",
+    "key_points": [
+      "男子使用 ChatGPT 处理法律纠纷",
+      "因向 AI 展示可能包含机密信息的证据而面临制裁"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "a05e8c4a4ab692790fcf3270565cc394",
+    "title": "AI shopping is glitchy, messy, and maybe great for business",
+    "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业动态",
+    "language": "en",
+    "published": "2026-12-16T12:00:00+00:00",
+    "content_snippet": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as [&#8230;]",
+    "title_zh": "AI 购物体验：故障频出、混乱不堪，但或有利可图",
+    "summary_zh": "尽管目前 AI 购物机器人的体验充满故障和混乱，但这种代理人购物模式可能对商业产生巨大影响，并引发反机器人工具等新兴对抗措施。",
+    "key_points": [
+      "当前 AI 购物代理体验不佳但商业潜力巨大",
+      "购物机器人的兴起催生了反机器人屏蔽工具"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
