@@ -338,5 +338,58 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "bb86d3d2955f5d1af67c595d129a8873",
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-17T01:09:22+00:00",
+    "content_snippet": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+    "title_zh": "Meta 的 Muse 智能体可生成图片与视频，假日 AI 内容泛滥在即",
+    "summary_zh": "Meta 旗下 AI 代理 Muse 新增图像和视频生成功能，用户可在 Meta 各大社交应用中分享这些内容，预计将在假日季引发大量 AI 生成内容。",
+    "key_points": [
+      "Muse 代理新增图像和视频生成能力",
+      "生成内容可跨 Meta 旗下各社交应用分享",
+      "可能加剧假日期间的 AI 生成内容充斥问题"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "meta"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "ced3bc7080bfe395440d9266a4f57f99",
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-17T00:21:58+00:00",
+    "content_snippet": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+    "title_zh": "前 AI 研究员指控 OpenAI 和 Anthropic 为保持竞争力而放松安全标准",
+    "summary_zh": "来自 OpenAI 和 Anthropic 的前研究员的宣誓证词揭露，商业压力、员工财务激励和激烈竞争可能削弱了这些公司自我监管 AI 安全实践的能力。",
+    "key_points": [
+      "前员工指控两家公司为竞争而牺牲安全标准",
+      "商业压力与财务激励被指影响安全实践",
+      "引发对 AI 企业自我监管有效性的质疑"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [
+      "openai",
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
