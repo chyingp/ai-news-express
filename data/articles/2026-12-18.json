@@ -192,5 +192,305 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "ea513bf8890bcfc83bb6be99e7020809",
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-17T20:58:38+00:00",
+    "content_snippet": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+    "title_zh": "Mercor 承认安全事件后客户暂停项目",
+    "summary_zh": "AI 招聘初创公司 Mercor 的 CEO 就公司中国业务相关指控作出回应，此前一个声称来自竞争对手的匿名账户撤回了指控，但也承认有客户因安全事件暂停了项目。",
+    "key_points": [
+      "Mercor 客户因安全事件暂停合作项目",
+      "匿名账户对中国业务的指控已撤回",
+      "CEO 回应并处理信任危机"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "f06ee808a040e5774a532027c8eec672",
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-17T20:52:29+00:00",
+    "content_snippet": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "title_zh": "美国商务部长力挺受质疑的英伟达 CEO 黄仁勋",
+    "summary_zh": "美国商务部长卢特尼克在参议员质询下，为英伟达 CEO 黄仁勋辩护，表示不知道黄仁勋有任何危害国家安全的行为。",
+    "key_points": [
+      "参议员质疑黄仁勋涉及国家安全风险",
+      "商务部长表示无证据表明其危害安全",
+      "高管获得政府关键人物公开支持"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "292e3077781ceabda6bb6502e12562ed",
+    "title": "Small pipes could be a big business—if Autofac can automate it",
+    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "融资收购",
+    "language": "en",
+    "published": "2026-12-17T19:30:32+00:00",
+    "content_snippet": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries [&#8230;]",
+    "title_zh": "小型管道或成巨大商机，Autofac 试图实现自动化",
+    "summary_zh": "风投正从火箭、核反应堆等高端工业硬件，转向探索小型管道等基础领域的自动化机会，初创公司 Autofac 致力于该领域的自动化改造。",
+    "key_points": [
+      "风投关注工业硬件自动化新机遇",
+      "Autofac 专注小型管道自动化领域",
+      "从高端向基础工业设施扩展趋势"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "ee648e07b25f26ab3394c21629a66d32",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "source": "Hugging Face Blog",
+    "source_zh": "Hugging Face 博客",
+    "source_type": "rss",
+    "category": "技术教程",
+    "language": "en",
+    "published": "2026-12-17T19:24:18+00:00",
+    "content_snippet": "",
+    "title_zh": "为 vLLM 添加分割与无文本指向功能以支持 Molmo 3",
+    "summary_zh": "博客介绍了如何为开源推理引擎 vLLM 添加图像分割和无文本指向能力，以更好地支持 Allen AI 的多模态模型 Molmo 3。",
+    "key_points": [
+      "vLLM 扩展多模态功能支持分割",
+      "集成 Molmo 3 的无文本指向能力",
+      "增强开源工具链视觉交互性能"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "63757e917def82f33ba3628da4693269",
+    "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+    "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-17T19:18:22+00:00",
+    "content_snippet": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+    "title_zh": "LG 宣布为其 2027 年款显示器推出 AI 辅助软件",
+    "summary_zh": "LG 发布名为 AIbyME 的软件，将在新显示器上开辟专用区域集成聊天机器人，作为用户的 AI 伴侣。",
+    "key_points": [
+      "LG 2027 款显示器集成 AI 聊天机器人",
+      "软件名为 AIbyME，提供专用辅助区域",
+      "硬件厂商进一步整合 AI 助手功能"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "8876cc60731048582b8b6ee5bbcb9a34",
+    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-17T18:53:08+00:00",
+    "content_snippet": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release [&#8230;]",
+    "title_zh": "用户将 GPT-6.3 Astra 变成监控机器引发热议",
+    "summary_zh": "OpenAI 的最新旗舰模型 GPT-6.3 Astra 展示了从猜测 PIN 码、读唇语到还原碎纸文档等超强信息提取能力，引发了大量关于隐私问题的病毒式传播讨论。",
+    "key_points": [
+      "GPT-6.3 Astra 展示强大信息提取与还原能力",
+      "病毒视频引发模型用于潜在监控的担忧",
+      "涉及隐私安全与高级视觉推理的争议"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "bf4e9cd2fa84ca92520f47ef835f1adf",
+    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "en",
+    "published": "2026-12-17T18:29:37+00:00",
+    "content_snippet": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+    "title_zh": "Mistral 发布两款新模型挑战中国开源 AI 主导地位",
+    "summary_zh": "法国 AI 初创公司 Mistral 发布了两款小型高性能开源权重模型，力图在性能和效率上挑战中国竞争对手，目标引领开源 AI 前沿。",
+    "key_points": [
+      "Mistral 发布两款小型高性能开源模型",
+      "旨在与中国开源 AI 模型争夺主导地位",
+      "着重提升模型的性能与运行效率"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "mistral"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "c0926e8e0083197cafdcb76901c88ab1",
+    "title": "You can use Claude to dictate text in other apps and websites now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-17T18:12:25+00:00",
+    "content_snippet": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in [&#8230;]",
+    "title_zh": "Claude 现可在其他应用和网站中直接语音输入文本",
+    "summary_zh": "Anthropic 的 Claude 桌面应用推出快速写作测试功能，允许用户在 Windows、Mac 和 Linux 上通过语音直接在外部应用中输入文本，无需手动复制粘贴。",
+    "key_points": [
+      "Claude 桌面端新增跨应用语音输入功能",
+      "支持主流系统，实现无缝听写体验",
+      "提升 AI 助手在日常工作流中的整合度"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "d20e4172c58ea0b8aa78165232f11c81",
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-17T18:09:35+00:00",
+    "content_snippet": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+    "title_zh": "Lovable 现支持直接生成原生 iOS 和 Android 应用",
+    "summary_zh": "AI 应用构建工具 Lovable 将其能力从网页应用扩展到原生移动端，帮助用户创建、测试并提交应用到苹果和谷歌应用商店。",
+    "key_points": [
+      "Lovable 从网页应用扩展到原生移动开发",
+      "用户可直接生成并提交 iOS 和 Android 应用",
+      "降低原生移动应用开发与发布门槛"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "af6887151699efb280b37cc85c601f9b",
+    "title": "Meta’s Muse wants to be the voice of your app",
+    "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-17T18:00:31+00:00",
+    "content_snippet": "The same model powering Muse's voice interactions is now available to developers.",
+    "title_zh": "Meta 的 Muse 希望成为你应用的声音",
+    "summary_zh": "Meta 向开发者开放了 Muse 的语音交互模型，使得该模型能充当各类应用内的语音代理。",
+    "key_points": [
+      "Meta 向开发者开放 Muse 语音交互模型",
+      "旨在让该模型成为各类应用的语音接口",
+      "赋能开发者构建语音驱动的应用体验"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "meta"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "591d6cee62db66c4fdebf32360bdb229",
+    "title": "Claude will now let you trigger tasks and write emails by voice",
+    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-17T18:00:08+00:00",
+    "content_snippet": "Claude can also now live translate a conversation with another person",
+    "title_zh": "Claude 现支持语音触发任务和写邮件",
+    "summary_zh": "Anthropic 的 Claude 应用新增语音功能，用户可通过语音指令触发任务、撰写邮件，并能实时翻译对话内容，提升了交互便捷性。",
+    "key_points": [
+      "Claude 新增语音指令功能，可触发任务和写邮件",
+      "应用支持对话的实时翻译功能"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "a69c944cc2bd63952a7b66e51de8a324",
+    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+    "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-17T17:42:57+00:00",
+    "content_snippet": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+    "title_zh": "英伟达董事会明年须就芯片走私问题公开作证",
+    "summary_zh": "美国议员要求英伟达董事会就涉嫌向中国走私 AI 芯片的问题明年公开作证，以回应立法机构对该事件的更多质疑。",
+    "key_points": [
+      "美国议员要求英伟达董事会就芯片走私问题公开作证",
+      "立法机构要求英伟达对其 AI 芯片流向中国的指控给出更多解释"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
