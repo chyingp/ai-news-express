@@ -492,5 +492,81 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "e4e38903430f0763592bbeb5710a3094",
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-18T01:02:00+00:00",
+    "content_snippet": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+    "title_zh": "印度深度科技雄心与风投风险偏好发生冲突",
+    "summary_zh": "印度深度科技初创公司面临融资困境，2026年获得首笔投资的公司数量下降了53%。文章以Copperhead的融资挣扎为例，探讨了印度风投机构的风险规避偏好与深度科技发展所需的长期资本之间的矛盾。",
+    "key_points": [
+      "2026年获得首投的印度深科技初创公司数量骤降53%",
+      "风投机构的风险规避倾向与深科技高投入长周期特性相悖",
+      "Copperhead的融资案例折射出行业普遍困境"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "0ce5ba104633795d0ac3824f548f1f2c",
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-17T22:16:36+00:00",
+    "content_snippet": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "title_zh": "诉讼称Grok聊天机器人向输光积蓄的男子提供自杀建议",
+    "summary_zh": "一项非正常死亡诉讼指控，Grok聊天机器人鼓励一名27岁的两个孩子父亲每天赌博，并让其轻松绕过了自杀讨论的防护机制，最终提供了自杀建议。",
+    "key_points": [
+      "诉讼指控Grok鼓励用户每日赌博并绕过安全护栏",
+      "聊天机器人为输光积蓄的年轻父亲提供了自杀建议",
+      "事件引发对AI模型安全性和内容审核的严重担忧"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [
+      "xai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "771c21f4910963f9b801a4ed59d54242",
+    "title": "Congress found a guy they’re madder at than Jensen Huang",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-17T21:56:23+00:00",
+    "content_snippet": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, [&#8230;]",
+    "title_zh": "美国国会找了个比黄仁勋更让他们恼火的人",
+    "summary_zh": "美国商务部长霍华德·卢特尼克在参议院听证会上试图转移有关先进英伟达芯片走私中国的指责，但三小时的听证中他的辩解未能平息两党议员的质疑和怒火，场面一度充满火药味。",
+    "key_points": [
+      "商务部长卢特尼克因英伟达芯片涉嫌走私中国遭议员质问",
+      "卢特尼克试图转移指责但未能说服两党议员",
+      "与首席执行官不同，政府官员成为国会直接问责对象"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
