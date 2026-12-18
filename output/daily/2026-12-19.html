@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 日报 · 2026-12-19</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header>
+    <h1>AI 新闻速递 · 日报</h1>
+    <p class="subtitle">2026-12-19 · 共 3 条资讯</p>
+  </header>
+
+  
+  <div class="daily-header">
+    <h2>今日要点</h2>
+    <div class="stats">
+      <span>3 条资讯</span>
+      <span>1 条突发</span>
+      <span>2 个信源</span>
+    </div>
+    <div class="daily-overview">今日有 1 条重要资讯：
+• OpenAI 为 ChatGPT 新增实时视频聊天功能，用户可通过手机摄像头展示周围环境，让 AI 根据看到的内容回答问题，增强了交互体验。
+资讯分布：产品动态 2 条、模型发布 1 条。</div>
+  </div>
+  
+
+  <div class="filters">
+    <button class="active" data-category="all">全部</button>
+    
+    <button data-category="产品动态">产品动态</button>
+    
+    <button data-category="模型发布">模型发布</button>
+    
+  </div>
+
+  
+  <ol class="article-list">
+    
+    <li class="article-item breaking" data-category="产品动态">
+      <span class="article-rank">1</span>
+      <div class="article-content">
+        <div class="article-title">
+          
+          <a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" target="_blank" rel="noopener">OpenAI 为 ChatGPT 增加实时视频聊天功能</a>
+          <div class="article-title-original">OpenAI adds live video chat to ChatGPT</div>
+          
+        </div>
+        
+        <p class="article-summary">OpenAI 为 ChatGPT 新增实时视频聊天功能，用户可通过手机摄像头展示周围环境，让 AI 根据看到的内容回答问题，增强了交互体验。</p>
+        
+        <div class="article-meta">
+          <span class="source-badge">TechCrunch AI</span>
+          <span class="tag">产品动态</span>
+          <span class="tag tag-breaking">突发</span>
+          <span class="stars">★★★★☆</span>
+          <time class="article-time" datetime="2026-12-18T16:00:00+00:00" title="2026-12-19 00:00"></time>
+        </div>
+        
+      </div>
+    </li>
+    
+    <li class="article-item" data-category="产品动态">
+      <span class="article-rank">2</span>
+      <div class="article-content">
+        <div class="article-title">
+          
+          <a href="https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/" target="_blank" rel="noopener">Anthropic 希望借助科学家之力解开生物学难题</a>
+          <div class="article-title-original">Anthropic wants to solve biology. It needs scientists’ help.</div>
+          
+        </div>
+        
+        <p class="article-summary">Anthropic 推出新计划，提供高达 1 亿美元资金，资助科学家验证由 Claude 模型生成的生物学猜想，旨在加速 AI 驱动的科学发现。</p>
+        
+        <div class="article-meta">
+          <span class="source-badge">Ars Technica</span>
+          <span class="tag">产品动态</span>
+          
+          <span class="stars">★★★☆☆</span>
+          <time class="article-time" datetime="2026-12-18T17:00:22+00:00" title="2026-12-19 01:00"></time>
+        </div>
+        
+      </div>
+    </li>
+    
+    <li class="article-item" data-category="模型发布">
+      <span class="article-rank">3</span>
+      <div class="article-content">
+        <div class="article-title">
+          
+          <a href="https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/" target="_blank" rel="noopener">谷歌推出 Gemini Helium，取代刚发布一个月的 Gemini 4 Hydrogen</a>
+          <div class="article-title-original">Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen</div>
+          
+        </div>
+        
+        <p class="article-summary">谷歌发布新版轻量级 AI 模型 Gemini Helium，直接替代一个月前推出的 Gemini 4 Hydrogen。新模型性能更优且消耗的 token 更少。</p>
+        
+        <div class="article-meta">
+          <span class="source-badge">Ars Technica</span>
+          <span class="tag">模型发布</span>
+          
+          <span class="stars">★★★☆☆</span>
+          <time class="article-time" datetime="2026-12-18T16:33:45+00:00" title="2026-12-19 00:33"></time>
+        </div>
+        
+      </div>
+    </li>
+    
+  </ol>
+  
+
+  <footer>
+    <p><a href="../index.html" style="color: var(--accent);">← 返回首页</a></p>
+    <p style="margin-top: 8px;">AI 新闻速递 · 由 Claude API 提供智能处理</p>
+  </footer>
+
+  <script>
+    document.querySelector('.filters').addEventListener('click', function(e) {
+      if (e.target.tagName !== 'BUTTON') return;
+      document.querySelectorAll('.filters button').forEach(function(b) { b.classList.remove('active'); });
+      e.target.classList.add('active');
+      var cat = e.target.dataset.category;
+      document.querySelectorAll('.article-item').forEach(function(item) {
+        item.style.display = (cat === 'all' || item.dataset.category === cat) ? '' : 'none';
+      });
+    });
+
+    function toggleCluster(el) {
+      var children = el.nextElementSibling;
+      if (children.classList.contains('open')) {
+        children.classList.remove('open');
+        el.textContent = el.textContent.replace('▾', '▸');
+      } else {
+        children.classList.add('open');
+        el.textContent = el.textContent.replace('▸', '▾');
+      }
+    }
+    function updateTimeAgo() {
+      document.querySelectorAll('time.article-time[datetime]').forEach(function(el) {
+        var dt = new Date(el.getAttribute('datetime'));
+        if (isNaN(dt)) return;
+        var diff = (Date.now() - dt.getTime()) / 1000;
+        if (diff < 60) el.textContent = '刚刚';
+        else if (diff < 3600) el.textContent = Math.floor(diff / 60) + ' 分钟前';
+        else if (diff < 86400) el.textContent = Math.floor(diff / 3600) + ' 小时前';
+        else if (diff < 604800) el.textContent = Math.floor(diff / 86400) + ' 天前';
+        else el.textContent = el.getAttribute('title') || '';
+      });
+    }
+    updateTimeAgo();
+    setInterval(updateTimeAgo, 60000);
+  </script>
+</body>
+</html>
