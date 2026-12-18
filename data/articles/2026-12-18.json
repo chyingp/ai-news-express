@@ -568,5 +568,54 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "9a38f7538f226857cfecdaa26eb1f9c6",
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-18T02:01:55+00:00",
+    "content_snippet": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
+    "title_zh": "Meta 巨型 AI 数据中心正考验美国国会新许可法",
+    "summary_zh": "Meta 在路易斯安那州的 AI 数据中心项目要求当地电力公司新建七座燃气电厂，引发对居民电费上涨的担忧，凸显 AI 高能耗带来的社会成本问题。",
+    "key_points": [
+      "Meta 数据中心需建七座燃气电厂供电",
+      "能源公司成本回收可能导致居民电费上涨",
+      "该项目成为 AI 能耗与基础设施新规的试验案例"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "meta"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "aa114080021af83de0477b2cba50a02e",
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "en",
+    "published": "2026-12-18T01:32:25+00:00",
+    "content_snippet": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+    "title_zh": "Thinking Machines 实时 AI 模型启动有限预览，距首次展示约七个月",
+    "summary_zh": "由 Murati 领导的 Thinking Machines 公司在经历坎坷一年后，推出其承诺的实时 AI 模型有限预览版，标志着一项小而切实的胜利。",
+    "key_points": [
+      "距首次展示约七个月后推出实时 AI 模型预览",
+      "公司经历一年坎坷后取得小幅突破"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
