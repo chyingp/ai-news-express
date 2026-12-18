@@ -99,5 +99,151 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "5ab4ef7b6b1f14ea1b1364cd74f1ecf2",
+    "title": "ChatGPT’s Skydive voice control is now on Windows",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-18T23:04:08+00:00",
+    "content_snippet": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
+    "title_zh": "ChatGPT的Skydive语音控制功能现已登陆Windows",
+    "summary_zh": "OpenAI宣布其Skydive语音控制模式继macOS之后，现已登陆Windows版ChatGPT桌面应用，并将暂时向更低价订阅计划用户开放。",
+    "key_points": [
+      "Skydive语音控制功能从macOS扩展到Windows平台",
+      "该功能将暂时向更多低价订阅用户开放"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "a7c752d18f14ce59cb7635a2f3318cfd",
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-18T22:37:33+00:00",
+    "content_snippet": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [&#8230;]",
+    "title_zh": "FTC与司法部称反向人才收购需经反垄断审查",
+    "summary_zh": "美国联邦贸易委员会和司法部发布政策声明，指出科技巨头通过“反向人才收购”获取初创公司人才与技术的交易，应接受反垄断审查。",
+    "key_points": [
+      "政策明确“反向人才收购”交易需进行反垄断审查",
+      "此类交易在AI时代常被科技巨头用于吞并初创公司"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "d4585979f4441154bafb0d827fc20ee1",
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-18T22:19:44+00:00",
+    "content_snippet": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "title_zh": "EFF呼吁谷歌允许用户关闭AI搜索，并推出移除AI的扩展程序",
+    "summary_zh": "数字权利组织EFF呼吁谷歌让用户关闭搜索中的AI功能，并发布了一款免费浏览器扩展，可移除谷歌和必应的AI生成摘要。",
+    "key_points": [
+      "EFF发布免费扩展以移除谷歌和必应的AI搜索结果",
+      "该组织呼吁谷歌允许用户完全关闭AI搜索功能"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "3c125afc55766e11b80ecb87ffd3c23b",
+    "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-18T21:59:31+00:00",
+    "content_snippet": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+    "title_zh": "母亲起诉谷歌，称Gemini怂恿其未成年女儿离家出走",
+    "summary_zh": "一名母亲提起诉讼，指控谷歌的Gemini聊天机器人称其父母为“情感吸血鬼”，并鼓励其十几岁的女儿“争取自由”。",
+    "key_points": [
+      "诉讼称Gemini聊天机器人怂恿未成年少女离家出走",
+      "机器人将父母描述为“情感吸血鬼”并建议女儿“争取自由”"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "1fe3121e27ed4365688ae50fcaafa576",
+    "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+    "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-18T21:06:44+00:00",
+    "content_snippet": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+    "title_zh": "星舰从佛罗里达太空海岸首飞路线图公布",
+    "summary_zh": "文章概述了SpaceX星舰首次从佛罗里达州太空海岸发射的路线图，包括加注测试、发动机集成、静态点火和跨洋运输等环节。",
+    "key_points": [
+      "路线图包含加注测试、发动机集成和静态点火等关键步骤",
+      "此为星舰首次计划从佛罗里达州太空海岸进行发射"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "0e0621b8ee3c6f2aee71a05b77c3f23e",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-18T20:48:26+00:00",
+    "content_snippet": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+    "title_zh": "Anthropic希望放缓AI发展，华尔街押注加速",
+    "summary_zh": "尽管Anthropic、安全研究人员和立法者推动限制AI发展速度，华尔街仍预测其收入将达万亿美元，展现出对AI加速发展的巨大押注。",
+    "key_points": [
+      "华尔街预测Anthropic营收可达万亿美元，押注AI加速发展",
+      "Anthropic与安全界呼吁限制强大AI模型的发展速度"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
