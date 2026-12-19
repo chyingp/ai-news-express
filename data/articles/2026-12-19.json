@@ -245,5 +245,51 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "f66a0a1a227edc420d79ddbb4ea7b625",
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-18T23:43:27+00:00",
+    "content_snippet": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "title_zh": "a16z明星投资人Martin Casado：为什么我们不应恐惧AI安全末日",
+    "summary_zh": "安德森·霍洛维茨基金的AI投资人Martin Casado表示，相较于AI带来的其他问题，网络安全并非他担忧的领域。",
+    "key_points": [
+      "知名风投人士认为AI网络安全风险被过度渲染",
+      "对比其他AI隐忧，网络安全威胁并非首要关注点"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "dd27faa0cd4b8ab1626ca8bcbe8b0801",
+    "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+    "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-18T23:23:02+00:00",
+    "content_snippet": "During recycling, the carbon dioxide gets captured into a mineral.",
+    "title_zh": "化学家将空气中的二氧化碳转化为可回收塑料",
+    "summary_zh": "科研团队开发出新技术，能够捕获空气中的二氧化碳并将其转化为可回收的塑料材料，回收过程中碳被固定在矿物里。",
+    "key_points": [
+      "新技术实现从空气中捕获CO2并制成塑料",
+      "该塑料可回收，且回收过程能固存二氧化碳"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
