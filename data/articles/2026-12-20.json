@@ -48,5 +48,103 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "826a35c0b7e26530b12e23b5d2fce5c1",
+    "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+    "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-20T12:05:36+00:00",
+    "content_snippet": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+    "title_zh": "是什么驱动了2026年的极端高温和风暴？厄尔尼诺只是部分原因。",
+    "summary_zh": "文章探讨了导致2026年全球极端高温和风暴天气的复杂因素。除了厄尔尼诺现象外，全球地表平均气温一度超过2摄氏度，表明气候变化等其他长期因素也扮演了关键角色。",
+    "key_points": [
+      "2026年全球月均地表气温首次超过2摄氏度阈值",
+      "极端天气由厄尔尼诺和长期气候变化共同驱动",
+      "研究揭示了除自然现象外的深层气候因素"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "e3c49bf4f5297d4edb1c37b2ec46e6f5",
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "en",
+    "published": "2026-12-20T11:59:15+00:00",
+    "content_snippet": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]",
+    "title_zh": "OpenAI声称解决了又一个著名的千禧年数学大奖难题",
+    "summary_zh": "OpenAI宣布其人工智能系统成功解决了一个困扰数学界数十年的千禧年大奖难题。如果得到验证，这将是AI在基础科学领域取得的又一颠覆性成就，可能彻底改变数学研究。",
+    "key_points": [
+      "OpenAI称其AI破解了一个著名的千禧年数学难题",
+      "该难题已困扰顶尖数学家数十年，若验证属实意义重大",
+      "此举标志着AI在颠覆基础科学领域的突破性进展"
+    ],
+    "importance": 5,
+    "is_breaking": true,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "8aece01920c38391c41fe31131a4d1c1",
+    "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+    "url": "https://www.qbitai.com/2026/12/518027.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-12-20T09:23:58+00:00",
+    "content_snippet": "",
+    "title_zh": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+    "summary_zh": "在MEET2027大会上，中科院自动化所介绍了紫东太初多模态大模型在AI for Science（科学智能）领域的最新实践，展示了该模型如何整合多种模态数据，加速并改变传统科学研究范式。",
+    "key_points": [
+      "紫东太初多模态大模型落地科学智能领域",
+      "展示了整合多模态数据加速科学发现的新范式",
+      "该实践案例在MEET2027大会上公布"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "9dafa9cfe55fc071b7f7a13b52264a9f",
+    "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+    "url": "https://www.qbitai.com/2026/12/518025.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-12-20T09:19:59+00:00",
+    "content_snippet": "",
+    "title_zh": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+    "summary_zh": "文章介绍了赛力斯推出的一款面向家庭场景的物理AI助手。该产品不同于工业或专业用途，强调实用性和生活化，能够无缝融入日常起居环境，提供陪伴和辅助功能。",
+    "key_points": [
+      "赛力斯发布面向家庭场景的物理AI助手",
+      "产品设计强调生活化，可从4S店直接进入客厅使用",
+      "目标是打造能融入日常生活的陪伴型智能助手"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
