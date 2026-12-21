@@ -118,5 +118,82 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "2679261775a877b70f50fc7f674f99d3",
+    "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+    "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-21T12:00:51+00:00",
+    "content_snippet": "Big AI questions loom for 2027 after Americans beat back data centers.",
+    "title_zh": "“答案是不”：美国人投票反对数据中心后，下一步是什么？",
+    "summary_zh": "随着美国民众投票否决数据中心建设，AI行业面临重大基础设施挑战，2027年的大规模扩张计划遭遇民意阻力。",
+    "key_points": [
+      "美国民众投票否决数据中心建设",
+      "AI行业基础设施扩张面临民意阻力",
+      "2027年AI发展计划将因此调整"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "2e8535dcb9463df5970399ea418ba531",
+    "title": "When we look at AI all we see is ourselves",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-21T12:00:00+00:00",
+    "content_snippet": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips [&#8230;]",
+    "title_zh": "当我们审视AI时，眼中看到的只有我们自己",
+    "summary_zh": "文章指出，人们谈论AI时往往投射自身欲望，例如扎克伯格想自动化个人生活，而AI领袖们则设想能让自己权力达到顶峰的神级机器。",
+    "key_points": [
+      "人们常将个人欲望投射到AI愿景中",
+      "科技领袖的AI设想反映了权力追求",
+      "AI讨论带有强烈的主观色彩"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "meta",
+      "anthropic",
+      "openai",
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "3077fc10975462e672a3ecd21eeae7ef",
+    "title": "The six worst technologies of 2026",
+    "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-21T10:00:00+00:00",
+    "content_snippet": "Hello, and welcome to MIT Technologies Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than&#8230;",
+    "title_zh": "2026年六大最差技术",
+    "summary_zh": "《麻省理工科技评论》发布年度最差技术榜单，盘点2026年的技术失误、威胁和失败，对相关公司和个人的不当技术部署进行鞭挞。",
+    "key_points": [
+      "MIT科技评论发布2026年最差技术榜单",
+      "盘点年度技术失误与失败案例",
+      "批判公司和个人的不当技术应用"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
