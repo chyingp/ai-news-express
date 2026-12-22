@@ -444,5 +444,134 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "162aa3e02ae21c275ab227550360dec8",
+    "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+    "url": "https://www.qbitai.com/2026/12/518477.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "zh",
+    "published": "2026-12-22T00:34:48+00:00",
+    "content_snippet": "圣诞额度最高翻倍",
+    "title_zh": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+    "summary_zh": "Anthropic发布Claude 5.6系列，编程能力超越GPT-6.3 Astra，重新夺回基础模型性能榜首，并推出圣诞额度翻倍活动。",
+    "key_points": [
+      "Claude 5.6编程基准测试超越GPT-6.3 Astra",
+      "重夺基础模型性能排行榜首位",
+      "限时推出圣诞额度翻倍优惠活动"
+    ],
+    "importance": 5,
+    "is_breaking": true,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "8f912b41de91102019aa447499196ee0",
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-21T23:05:26+00:00",
+    "content_snippet": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+    "title_zh": "英伟达丑闻推动美国国会加强芯片出口管制",
+    "summary_zh": "因英伟达安全丑闻，美国国会罕见一致通过三项芯片出口管制法案，包括AI监督法案，已提交总统签署，旨在收紧技术出口。",
+    "key_points": [
+      "英伟达安全丑闻促使国会迅速行动",
+      "众议院全票通过三项芯片出口管制法案",
+      "AI OVERWATCH法案等提交总统等待签署"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "2ef204c9b4d36a28939f20b0d24983ce",
+    "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+    "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-21T22:11:56+00:00",
+    "content_snippet": "A clever workaround strips AI summaries while preserving useful search tools.",
+    "title_zh": "EFF推出新浏览器扩展，将谷歌与必应搜索简化为“仅链接”",
+    "summary_zh": "电子前哨基金会发布浏览器扩展，能移除谷歌和必应搜索结果中的AI摘要和其他杂乱内容，仅显示原始链接，同时保留实用搜索工具。",
+    "key_points": [
+      "EFF扩展可去除谷歌和必应的AI搜索结果摘要",
+      "保留图片、地图等实用搜索工具",
+      "旨在应对搜索界面日益臃肿的问题"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "5224544e093a458a5127f2caffa4b906",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-21T21:55:48+00:00",
+    "content_snippet": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "title_zh": "微软CEO抨击AI实验室制造网络安全危机并从中获利",
+    "summary_zh": "微软CEO纳德拉在个人博客发表文章，严厉批评AI实验室不仅制造了网络安全危机，还通过提供解决方案来从自己造成的问题中牟利。",
+    "key_points": [
+      "纳德拉指责AI实验室为牟利而制造安全危机",
+      "博文发于个人博客，措辞罕见严厉"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "microsoft"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "f6c8b31ce80ce13a4fcce2ae436c3a0b",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-21T21:35:40+00:00",
+    "content_snippet": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "title_zh": "OpenAI放宽模型限制，面向网络安全专业人士开放",
+    "summary_zh": "为回应企业用户抱怨，OpenAI发布新的网络安全模型，放宽了使用限制，旨在帮助防御者更快地修补系统漏洞。",
+    "key_points": [
+      "OpenAI针对网络安全专业人士放宽模型限制",
+      "新模型旨在加速系统漏洞修补",
+      "此举因企业用户抱怨而推动"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
