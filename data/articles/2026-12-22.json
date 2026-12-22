@@ -597,5 +597,97 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "bee654405a56064a751e29401fba7c8c",
+    "title": "AI in science: 5 existential questions, answered",
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-22T10:00:00+00:00",
+    "content_snippet": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
+    "title_zh": "AI 在科学中的五大存在主义问题",
+    "summary_zh": "MIT 科技评论探讨 AI 在科学研究中引发的五大深层问题，涵盖从早期自主实验机器人到当前 AI 对科学方法、人类角色和信任的挑战。",
+    "key_points": [
+      "回顾首个自主科研机器人亚当，引出 AI 对科学方法的改变",
+      "探讨 AI 介入科学后，人类科研者角色与信任的重新定义"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "ddd5f513fcc06591ab08784204b27f41",
+    "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+    "url": "https://www.qbitai.com/2026/12/518786.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-12-22T06:31:15+00:00",
+    "content_snippet": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+    "title_zh": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+    "summary_zh": "东阳光未来实验室发布灵巧操作标准化数据集，利用8台相机实现裸手动作捕捉，生成千万帧400Hz数据，旨在推动机器人操作能力的突破。",
+    "key_points": [
+      "东阳光推出标准化灵巧操作数据集，无需数据手套",
+      "8台相机实时捕捉千万帧400Hz裸手操作数据"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "f77bc189ef9e2b47acb1e91b32448ff8",
+    "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+    "url": "https://www.qbitai.com/2026/12/518752.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-12-22T05:18:11+00:00",
+    "content_snippet": "本来只是查个小漏洞，结果一路追到了1996年",
+    "title_zh": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+    "summary_zh": "国内 AI 工具在查找小漏洞时，意外追溯到 1996 年的源代码问题，引发对互联网长期隐藏安全风险的担忧，可能预示新一轮漏洞爆发。",
+    "key_points": [
+      "国产 AI 从当前漏洞追溯到 1996 年旧代码",
+      "揭示互联网数十年来隐藏的深层安全隐患"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "4eb2913870ba717e185a42d663d33471",
+    "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
+    "url": "https://www.qbitai.com/2026/12/518730.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-12-22T05:02:17+00:00",
+    "content_snippet": "奥特曼&#038;达里奥专属小情歌笑拉了",
+    "title_zh": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑",
+    "summary_zh": "一款国产 AI 音乐生成工具在全球排名中重回第一，作者利用其将 2026 年 AI 行业的热点事件创作成趣味专辑，展示其强大的音乐生成能力。",
+    "key_points": [
+      "国产 AI 音乐工具年末重返全球排行榜首位",
+      "用户用该工具将全年 AI 新闻制作成专辑，效果出色"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
