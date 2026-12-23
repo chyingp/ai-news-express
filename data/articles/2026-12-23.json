@@ -370,5 +370,55 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "e86d914cd18b98126162b7a1ccc69185",
+    "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+    "url": "https://www.qbitai.com/2026/12/518900.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-12-23T00:07:51+00:00",
+    "content_snippet": "“已经一年没手写代码了”",
+    "title_zh": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+    "summary_zh": "Claude Code之父长文宣称编程奇点已至，AI正取代人类编写代码的重复性劳动，人类唯一剩余的优势是想象力。",
+    "key_points": [
+      "Claude Code之父称已一年未手写代码",
+      "AI编程工具正消除重复性编码工作",
+      "文章认为人类未来核心价值在于想象力"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "06f560d75ba367a88ed6076390ad10e8",
+    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-22T22:54:35+00:00",
+    "content_snippet": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [&#8230;]",
+    "title_zh": "Grammarly就AI‘专家评审’功能与作者达成诉讼和解",
+    "summary_zh": "Grammarly母公司Superhuman同意支付300万至350万美元，和解因其AI‘专家评审’功能未经许可使用记者姓名而引发的集体诉讼。",
+    "key_points": [
+      "Grammarly因AI功能未经授权使用记者姓名被诉",
+      "母公司Superhuman赔偿超300万美元达成和解",
+      "集体诉讼由记者Julia Angwin今年早些时候提起"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
