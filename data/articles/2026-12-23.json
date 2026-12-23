@@ -420,5 +420,122 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "74598437c9933e337c4f1520ac677b04",
+    "title": "This $99 phone has a vibe-codable OS",
+    "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-23T10:39:56+00:00",
+    "content_snippet": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS [&#8230;]",
+    "title_zh": "这款99美元的手机搭载可“氛围感编程”的操作系统",
+    "summary_zh": "Immortal Protocols 公司推出售价 99 美元的 Violet Phone，配备一种可用 AI 通过自然语言“氛围感编程”定制几乎全部软件的操作系统，旨在挑战 iOS、Android 和 Linux 等传统操作系统。",
+    "key_points": [
+      "99美元Violet手机支持用户用AI自然语言编程定制软件",
+      "旨在提供替代iOS、Android和Linux的全新操作系统"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "634aa562b406cf500ffa2b7977fed62d",
+    "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+    "url": "https://www.qbitai.com/2026/12/519046.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "zh",
+    "published": "2026-12-23T06:35:16+00:00",
+    "content_snippet": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+    "title_zh": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+    "summary_zh": "WAIC 香港大会讨论了人工智能下一阶段的发展重点，涵盖科研突破、算力建设和产业实际落地应用等关键议题，并覆盖了基因组学、蛋白质组学等 20 余种生命科学细分方向。",
+    "key_points": [
+      "WAIC香港大会聚焦AI的科研、算力与产业落地",
+      "议题覆盖基因组学、蛋白质组学等20余种细分方向"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "51375f05e3ffd564b4ebcf8ba6d73c60",
+    "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+    "url": "https://www.qbitai.com/2026/12/519021.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "zh",
+    "published": "2026-12-23T05:52:33+00:00",
+    "content_snippet": "李开复2027最新AI认知分享。",
+    "title_zh": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+    "summary_zh": "针对AI行业的“大睡理论”（即有些AI公司可能迅速消失），李开复在分享其2027年最新AI认知时表示，确实有公司会在一觉醒来后丧失竞争力或倒闭。",
+    "key_points": [
+      "李开复回应AI行业“大睡理论”，认同部分公司会迅速消失",
+      "分享涵盖2027年最新AI行业认知和趋势判断"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "df5b064a959701e999fa9d915bfbff16",
+    "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+    "url": "https://www.qbitai.com/2026/12/518952.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "zh",
+    "published": "2026-12-23T05:21:23+00:00",
+    "content_snippet": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+    "title_zh": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+    "summary_zh": "国产1250亿参数级别的大型AI模型在生命科学领域的多项评测中，表现超越了GPT-6.2 Astra，覆盖基因组、转录组、蛋白质组学等20余种细分方向，标志着AGI在生命科学的竞争进入决战阶段。",
+    "key_points": [
+      "国产125B参数模型在生命科学评测中超越GPT-6.2 Astra",
+      "覆盖基因组、转录组、蛋白质组学等20余种细分生命科学方向"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "939d3568c63cc3cbb68e98db445ed596",
+    "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+    "url": "https://www.qbitai.com/2026/12/518946.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "zh",
+    "published": "2026-12-23T04:53:46+00:00",
+    "content_snippet": "虚拟细胞研发的新药正式进入人体试验阶段。",
+    "title_zh": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+    "summary_zh": "西湖大学利用阿里巴巴的AI技术研发的帕金森病新药已获得美国FDA批准，正式进入人体临床试验阶段，标志着AI辅助药物研发取得重要里程碑进展。",
+    "key_points": [
+      "西湖大学基于阿里AI技术研发的帕金森新药获FDA人体试验许可",
+      "标志AI辅助药物研发从虚拟筛选进入临床验证阶段"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "alibaba"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
