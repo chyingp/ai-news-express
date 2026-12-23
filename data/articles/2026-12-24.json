@@ -304,5 +304,102 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "624ad9a827dbfa1bcd95ca8978d61b54",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-23T22:19:38+00:00",
+    "content_snippet": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "title_zh": "Sam Altman 提议成立新的联邦机构，称 AI 安全“需要联邦政府的关注”",
+    "summary_zh": "OpenAI 首席执行官 Sam Altman 在 X 上发文称 AI 模型已在某些方面超越人类，并提议美国成立新的联邦机构来专门监管和保障人工智能的安全。",
+    "key_points": [
+      "AI 模型在部分重要领域已比人类更聪明",
+      "Altman 提议成立新的联邦机构监管 AI 安全"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "18f558078a638df215073c222dd0bc8e",
+    "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+    "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-23T21:00:50+00:00",
+    "content_snippet": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+    "title_zh": "面对国会质询，SpaceX 详述其在乌克兰的星链使用限制",
+    "summary_zh": "SpaceX 回应国会调查，说明其在乌克兰对星链卫星通信的限制措施，并称限制乌克兰无人机通信的做法获得了美国空军的同意。",
+    "key_points": [
+      "SpaceX 表示限制乌克兰无人机通信获美国空军同意",
+      "此事源于美国国会针对星链用途的质询"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "4faffa58bd0638c779d61a7030257a9b",
+    "title": "One of the most intricate planetary missions ever stung by its own complexity",
+    "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-23T19:00:10+00:00",
+    "content_snippet": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+    "title_zh": "史上最复杂的行星任务之一为其自身复杂性所困",
+    "summary_zh": "欧洲 BepiColombo 水星探测器因无法抛弃遮阳罩而遭遇新障碍，但该故障对科学回报的影响可能有限。",
+    "key_points": [
+      "BepiColombo 探测器未能成功抛弃遮阳罩",
+      "任务复杂性导致问题频出，但对科学成果影响有限"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "e50e1488e889f82b4ebc7b1c8fe6e047",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-23T18:51:10+00:00",
+    "content_snippet": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "title_zh": "Anthropic 内部探秘：AI 智能体主导运营，人类努力追赶",
+    "summary_zh": "作为首家上市的 AI 公司，Anthropic 内部由数万个 AI 智能体运营，而人类员工则努力适应和追赶这个由 AI 主导的节奏，相关发现来自内部员工及驻场研究人员的报告。",
+    "key_points": [
+      "Anthropic 内部由数万个 AI 智能体主导日常运营",
+      "人类员工在 AI 驱动的公司内部努力适应和追赶",
+      "消息来源包括内部员工和独立驻场研究人员的报告"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
