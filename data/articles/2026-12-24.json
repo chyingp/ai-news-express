@@ -280,5 +280,29 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "5a65c9ef309545bb6c5eb2ec2d7b76f5",
+    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+    "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-23T18:30:32+00:00",
+    "content_snippet": "Without good prompts, AI writes too many words too quickly.",
+    "title_zh": "“避免美式用语”：英国法官因AI投诉泛滥建议优化提示词",
+    "summary_zh": "面对当事人大量使用AI生成、冗长且带美式英语的诉状而引发的投诉，一名英国法官发布指南，建议诉讼当事人通过更好的提示词来引导AI，避免输出啰嗦和不规范的内容。",
+    "key_points": [
+      "英国法官因AI生成诉状质量低劣（冗长、美式用语）而面临大量投诉。",
+      "法官发布官方指南，指导诉讼当事人如何通过改进提示词更好地使用AI工具。",
+      "指南强调，不良提示词会导致AI生成过多无效内容。"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
