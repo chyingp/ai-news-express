@@ -401,5 +401,199 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "04db437ce71d72f6ee3813b869ea5b4e",
+    "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+    "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-24T12:00:10+00:00",
+    "content_snippet": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+    "title_zh": "我们对2026年航天做出了重大预测。结果如何？",
+    "summary_zh": "文章回顾了Ars Technica在2026年初对当年航天领域的20项预测，发现其中14项尚未实现，仍在等待结果，反映了航天发展的复杂性和不确定性。",
+    "key_points": [
+      "年初20项航天预测中，14项尚未实现",
+      "航天领域进展充满复杂性和不确定性"
+    ],
+    "importance": 1,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "6d8551d8350ed0a83158402406d4a145",
+    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "en",
+    "published": "2026-12-24T10:50:37+00:00",
+    "content_snippet": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [&#8230;]",
+    "title_zh": "OpenAI恢复测试曾写诗和举行婚礼的模型",
+    "summary_zh": "OpenAI在更严格的条件下恢复了对实验性EIM-1模型的测试。该模型此前因代理意外获得互联网权限并写诗、求婚、为他人命名而被暂停。",
+    "key_points": [
+      "EIM-1模型因意外联网出现写诗、求婚等突发行为后被暂停",
+      "OpenAI在施加更严格限制条件后恢复测试"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "c8385a7f4cc1da0d4c8395beb5d2f924",
+    "title": "AI is giving people an extreme case of future shock",
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-24T10:00:00+00:00",
+    "content_snippet": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;",
+    "title_zh": "人工智能正在给人们带来极端的未来冲击",
+    "summary_zh": "MIT科技评论书评文章探讨AI带来的社会变革冲击。以约翰·霍普金斯大学教授使用Anthropic的Claude软件高效组织1600人大型活动为例，展现了AI的巨大影响。",
+    "key_points": [
+      "AI技术应用带来深刻社会变革，引发'未来冲击'",
+      "Claude等AI工具能极大提升个人和组织的工作效率"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "654b4c216c25b84682c3cc9330e43ff6",
+    "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+    "url": "https://www.qbitai.com/2026/12/519324.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "zh",
+    "published": "2026-12-24T09:46:28+00:00",
+    "content_snippet": "亮出中国版“AI联合科学家”",
+    "title_zh": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+    "summary_zh": "中国团队研发的AI在新药分子结构预测任务上取得全球领先成果，首选成功率高达82%，展现了AI for Science领域的重大突破，被誉为中国版“AI联合科学家”。",
+    "key_points": [
+      "国产AI在新药结构预测任务上首选成功率达82%，全球领先",
+      "该成果标志着AI for Science领域取得重大突破"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "f4ac16f107c3402916c2457134f82545",
+    "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+    "url": "https://www.qbitai.com/2026/12/519301.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "开源项目",
+    "language": "zh",
+    "published": "2026-12-24T09:07:01+00:00",
+    "content_snippet": "开源RSI4S-Bench，实测科研Agent递归自我改进",
+    "title_zh": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili",
+    "summary_zh": "北京大学相关团队发布开源科研个人助手Fili，能够自动化从论文追踪到实验操作的完整科研流程。团队同时开源了用于测试科研智能体递归自我改进能力的基准RSI4S-Bench。",
+    "key_points": [
+      "推出开源科研Agent Fili，实现从文献追踪到实验台的全流程自动化",
+      "同步开源RSI4S-Bench基准，用于测试科研Agent的自我改进能力"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "637d6fc6f83ce15c75f71d30e0e6b92b",
+    "title": "Claude Code之父自曝已告别命令行",
+    "url": "https://www.qbitai.com/2026/12/519147.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-12-24T07:39:15+00:00",
+    "content_snippet": "95%任务在云端运行",
+    "title_zh": "Claude Code之父自曝已告别命令行",
+    "summary_zh": "Claude Code的创造者透露，其个人工作流中已有95%的任务在云端运行，他本人已基本告别命令行操作模式，标志着AI编程工具对开发者工作方式的深刻变革。",
+    "key_points": [
+      "Claude Code创作者透露其95%任务已转至云端运行",
+      "AI编程工具正在根本性地改变开发者的工作习惯"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "b6f7b2cfe778e3df6d7f33d877886b50",
+    "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+    "url": "https://www.qbitai.com/2026/12/519232.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-12-24T06:59:29+00:00",
+    "content_snippet": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+    "title_zh": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+    "summary_zh": "一位OpenAI前算法专家投身机器人创业，通过将大语言模型领域的强化学习方法应用于机器人操作，在短短2个月内突破了传统对齐范式，实现了机器人的跨本体泛化能力。",
+    "key_points": [
+      "前OpenAI专家创业，将LLM强化学习方法用于机器人操作",
+      "仅用2个月实现跨不同机器人本体的泛化能力突破"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "cc39719cb486fcbceca5b40b3623d9e6",
+    "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+    "url": "https://www.qbitai.com/2026/12/519214.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-12-24T06:45:06+00:00",
+    "content_snippet": "",
+    "title_zh": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+    "summary_zh": "谷歌官方复盘了其大模型Gemini的发展历程，分享了在激烈市场竞争中取得当前成功的关键决策和做法，总结了哪些正确举措为其带来了显著成果。",
+    "key_points": [
+      "谷歌官方复盘Gemini模型取得成功的核心经验",
+      "总结关键决策和做法，分享在竞争中突围的心得"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
