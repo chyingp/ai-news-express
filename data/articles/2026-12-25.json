@@ -144,5 +144,127 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "5bbc571792715d9f2a9b378e49e11a4a",
+    "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+    "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "技术教程",
+    "language": "en",
+    "published": "2026-12-25T11:00:28+00:00",
+    "content_snippet": "This holiday season, give the gift of repairability.",
+    "title_zh": "我的烟雾报警器像牛奶一样过期了——你的假日小工具不必如此",
+    "summary_zh": "作者借烟雾报警器因过期失效的经历，倡导假日消费应选择可维修、长寿命的电子产品，而非计划性报废的一次性产品。",
+    "key_points": [
+      "倡导购买可维修性高的电子产品作为假日礼物",
+      "批评消费电子产品普遍存在的计划性报废现象"
+    ],
+    "importance": 1,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "e084949335b8c090cc61dfffc9ad37e5",
+    "title": "Tiny trackers are unlocking the lives of insects",
+    "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-25T10:00:00+00:00",
+    "content_snippet": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,&#8230;",
+    "title_zh": "微型追踪器正在揭开昆虫生活的奥秘",
+    "summary_zh": "昆虫学家通过给昆虫安装微型跟踪器，在手机上追踪其迁徙路线，揭示此前未知的昆虫生活习性和活动模式。",
+    "key_points": [
+      "微型追踪技术使实时追踪昆虫长距离迁徙成为可能",
+      "研究揭示了从佛罗里达到俄亥俄的昆虫移动路径"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "8346f0f83adf460929920341c34219a0",
+    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+    "url": "https://www.qbitai.com/2026/12/519501.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-12-25T07:33:54+00:00",
+    "content_snippet": "",
+    "title_zh": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+    "summary_zh": "腾讯云与MiniMax合作，针对大模型强化学习场景完成20多项沙箱环境优化，旨在提升模型训练效率和性能。",
+    "key_points": [
+      "腾讯云与MiniMax联合优化沙箱环境超20项",
+      "优化旨在加速大模型的强化学习训练过程"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "tencent",
+      "minimax"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "77e9be7e8fa8abcd89a5839fb882659b",
+    "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+    "url": "https://www.qbitai.com/2026/12/519486.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "zh",
+    "published": "2026-12-25T07:27:55+00:00",
+    "content_snippet": "Adam之父也差点丢饭碗",
+    "title_zh": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+    "summary_zh": "Anthropic因被曝限制员工参与开源AI研究而引发争议，Hermes主创公开批评卡帕西的相关言论，并提及Adam作者也曾受影响。",
+    "key_points": [
+      "Anthropic被指限制员工参与开放AI研究引争议",
+      "Hermes主创怒怼卡帕西，并爆出Adam作者受影响的往事"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "0aa2d1dee2d45256e7ac97a1bf4731d4",
+    "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+    "url": "https://www.qbitai.com/2026/12/519436.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "zh",
+    "published": "2026-12-25T06:04:38+00:00",
+    "content_snippet": "模型、MCP、Agent三大网关合一",
+    "title_zh": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+    "summary_zh": "腾讯云发布新版AI网关，将模型、MCP和Agent三大网关功能合一，将云原生服务治理能力拓展到AI Agent应用场景。",
+    "key_points": [
+      "腾讯云发布新AI网关，整合模型、MCP和Agent三大网关",
+      "将云原生服务治理能力延伸至AI Agent时代"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "tencent"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
