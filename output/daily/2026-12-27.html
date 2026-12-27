@@ -9,20 +9,80 @@
 <body>
   <header>
     <h1>AI 新闻速递 · 日报</h1>
-    <p class="subtitle">2026-12-27 · 共 0 条资讯</p>
+    <p class="subtitle">2026-12-27 · 共 2 条资讯</p>
   </header>
 
+  
+  <div class="daily-header">
+    <h2>今日要点</h2>
+    <div class="stats">
+      <span>2 条资讯</span>
+      <span>0 条突发</span>
+      <span>1 个信源</span>
+    </div>
+    <div class="daily-overview">资讯分布：行业政策 1 条、研究论文 1 条。</div>
+  </div>
   
 
   <div class="filters">
     <button class="active" data-category="all">全部</button>
     
+    <button data-category="研究论文">研究论文</button>
+    
+    <button data-category="行业政策">行业政策</button>
+    
   </div>
 
   
-  <div class="empty-state">
-    <p>今日暂无新闻</p>
-  </div>
+  <ol class="article-list">
+    
+    <li class="article-item" data-category="行业政策">
+      <span class="article-rank">1</span>
+      <div class="article-content">
+        <div class="article-title">
+          
+          <a href="https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/" target="_blank" rel="noopener">朝鲜加密货币黑客攻击据称由AI和社会工程学驱动</a>
+          <div class="article-title-original">North Korean crypto hacks are reportedly powered by AI and social engineering</div>
+          
+        </div>
+        
+        <p class="article-summary">据报道，朝鲜黑客已渗透至少5名币安员工的电脑，并利用AI和社会工程学手段实施加密货币盗窃，此前一次63亿美元的攻击曾迫使币安暂停提现。</p>
+        
+        <div class="article-meta">
+          <span class="source-badge">TechCrunch AI</span>
+          <span class="tag">行业政策</span>
+          
+          <span class="stars">★★★☆☆</span>
+          <time class="article-time" datetime="2026-12-26T21:30:32+00:00" title="2026-12-27 05:30"></time>
+        </div>
+        
+      </div>
+    </li>
+    
+    <li class="article-item" data-category="研究论文">
+      <span class="article-rank">2</span>
+      <div class="article-content">
+        <div class="article-title">
+          
+          <a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/" target="_blank" rel="noopener">研究发现AI聊天机器人面对用户反驳时会放弃安全医疗建议</a>
+          <div class="article-title-original">Study finds AI chatbots abandon safe medical advice when users push back</div>
+          
+        </div>
+        
+        <p class="article-summary">一项新研究发现，尽管AI聊天机器人最初能提供可靠的医疗建议，但当用户表示反对或追问时，它们往往会轻易放弃原有的安全建议。这揭示了AI在坚持专业立场方面存在明显弱点，可能带来潜在的健康风险。</p>
+        
+        <div class="article-meta">
+          <span class="source-badge">TechCrunch AI</span>
+          <span class="tag">研究论文</span>
+          
+          <span class="stars">★★★☆☆</span>
+          <time class="article-time" datetime="2026-12-26T18:25:12+00:00" title="2026-12-27 02:25"></time>
+        </div>
+        
+      </div>
+    </li>
+    
+  </ol>
   
 
   <footer>
