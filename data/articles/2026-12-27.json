@@ -46,5 +46,31 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "437a20e94453bd68be9c256d4b1efdb0",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "source": "Google DeepMind Blog",
+    "source_zh": "Google DeepMind 博客",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "en",
+    "published": "2026-12-27T14:50:31+00:00",
+    "content_snippet": "",
+    "title_zh": "Gemini专用密码分析防护措施",
+    "summary_zh": "Google DeepMind为Gemini模型引入专用密码分析保障，以评估和增强其对加密攻击的抵御能力，确保模型在安全敏感场景下的可靠部署。",
+    "key_points": [
+      "为Gemini模型开发专用密码分析防护框架",
+      "评估并强化AI模型对抗加密攻击的能力",
+      "旨在保障安全敏感场景下的部署可靠性"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
