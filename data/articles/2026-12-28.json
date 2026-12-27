@@ -22,5 +22,31 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "9cf3196e7a8fac3b18118b750cf3448d",
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-27T19:32:22+00:00",
+    "content_snippet": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "title_zh": "谷歌为其Gemini模型增设防护栏以保护密码学安全",
+    "summary_zh": "谷歌宣布正在为AI模型Gemini增设防护机制，以防止该模型执行可能削弱密码学安全的任务，此举体现了科技公司在权衡能力与安全时的审慎决策。",
+    "key_points": [
+      "谷歌为Gemini模型添加限制，阻止其执行密码破译等任务",
+      "此举旨在防止AI模型能力被滥用于破坏加密系统",
+      "科技公司正面临在AI能力与安全性之间做出艰难平衡"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
