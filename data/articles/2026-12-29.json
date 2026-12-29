@@ -277,5 +277,77 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "7b3d4ee09d2c1bd21e4029cd965b20ab",
+    "title": "How will we know when we’ve found life beyond Earth?",
+    "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-29T10:00:00+00:00",
+    "content_snippet": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a&#8230;",
+    "title_zh": "我们如何知道发现了地球以外的生命？",
+    "summary_zh": "文章探讨了科学家如何通过生物标志物等证据，在火星等地外环境中确认生命存在，并回顾了探索历程与未来验证方法。",
+    "key_points": [
+      "寻找地外生命依赖复杂的生物标志物证据",
+      "科学家需建立严格标准以排除非生物过程",
+      "从50年前的火星探索到未来任务仍面临验证挑战"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "a7914a6ef4e9b950b5e13da441da7687",
+    "title": "Four predictions for cybersecurity in 2027",
+    "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-29T10:00:00+00:00",
+    "content_snippet": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,&#8230;",
+    "title_zh": "2027年网络安全的四大预测",
+    "summary_zh": "文章预测2027年网络安全趋势，指出AI发现的漏洞、软件更新导致的宕机等问题将持续加剧，即使顶级公司和政府也难以幸免于网络攻击。",
+    "key_points": [
+      "AI发现的漏洞将加速网络攻击",
+      "软件更新引发的宕机问题将持续困扰行业",
+      "攻击将变得更加频繁且难以防范"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "44d1b13bd3b85aefa95bd4262e2fafb7",
+    "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+    "url": "https://www.qbitai.com/2026/12/520025.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "开源项目",
+    "language": "zh",
+    "published": "2026-12-29T06:47:36+00:00",
+    "content_snippet": "国产算力快速适配",
+    "title_zh": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+    "summary_zh": "Sand.ai开源了视频模型MAGI-2，提供了完整的代码和模型权重，国产算力已对其进行快速适配，有望推动视频生成技术发展。",
+    "key_points": [
+      "Sand.ai开源了MAGI-2视频模型全套代码和权重",
+      "该模型被赞为视频模型领域的'新源神'",
+      "国产算力平台已对其进行快速适配"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
