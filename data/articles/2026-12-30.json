@@ -244,5 +244,223 @@
     "companies": [],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "524361ee29081b8a96c8a8e775c13656",
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "技术教程",
+    "language": "en",
+    "published": "2026-12-30T15:27:00+00:00",
+    "content_snippet": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "title_zh": "如何关闭谷歌文档中的AI弹窗",
+    "summary_zh": "本文提供了在谷歌文档中关闭“与Gemini共同创作”等AI弹窗的操作指南，帮助用户摆脱这些烦人的提示。",
+    "key_points": [
+      "指导用户关闭谷歌文档中的AI写作助手弹窗",
+      "针对‘与Gemini共同创作’功能进行屏蔽"
+    ],
+    "importance": 1,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "faf6d908292ab3e389def097edcf9ca6",
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-30T14:28:47+00:00",
+    "content_snippet": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]",
+    "title_zh": "谷歌Gemini AI代码泄露事件遭FBI调查",
+    "summary_zh": "FBI正在调查针对谷歌的网络攻击，黑客窃取了两个新发布的Gemini AI模型代码，谷歌正与当局合作处理此事。",
+    "key_points": [
+      "FBI介入调查谷歌Gemini AI模型代码被盗事件",
+      "黑客通过攻击窃取了两个新模型的相关代码"
+    ],
+    "importance": 4,
+    "is_breaking": true,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "0070b15f66bc9bb1dc3e4e2007126660",
+    "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+    "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-30T13:00:27+00:00",
+    "content_snippet": "Op-ed: A fridge should keep food cold, even without the latest software.",
+    "title_zh": "2026年智能家居公司阵痛，消费者买单",
+    "summary_zh": "文章评论指出，2026年智能设备厂商因软件问题频发，导致产品基本功能受影响，消费者为此付出了代价。",
+    "key_points": [
+      "智能设备因软件更新等问题影响基础功能",
+      "消费者为厂商的不成熟技术和服务承受损失"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "2801703e3292f843a1392dca93c467a4",
+    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "融资收购",
+    "language": "en",
+    "published": "2026-12-30T13:00:00+00:00",
+    "content_snippet": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among [&#8230;]",
+    "title_zh": "英伟达曾资助AI公司爆发，如今可能弃之不顾",
+    "summary_zh": "英伟达曾大力投资CoreWeave等新云服务商，但整个行业可能在2027年面临动荡，英伟达或减少支持。",
+    "key_points": [
+      "英伟达投资的新云服务商依赖其芯片和资金支持",
+      "行业预测2027年新云服务商将面临严峻挑战"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "nvidia"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "8c70d96b63b0e14f5bb4d27529adeef0",
+    "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+    "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+    "source": "Ars Technica",
+    "source_zh": "Ars Technica",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-30T12:00:04+00:00",
+    "content_snippet": "One court after another rejects claim that sports event contracts aren't gambling.",
+    "title_zh": "2026年预测市场：屡遭法院判定为赌博",
+    "summary_zh": "多个法院驳回了预测市场平台关于体育赛事合约非赌博的申辩，接连裁定其属于赌博行为。",
+    "key_points": [
+      "法院连续裁定体育赛事预测合约为赌博",
+      "预测市场平台的法律挑战遭遇失败"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "dc6d9d015b86cbbce53a9c01ce83be98",
+    "title": "The year AI hacked it all",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-30T12:00:00+00:00",
+    "content_snippet": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week [&#8230;]",
+    "title_zh": "AI安全灾难频发的一年：黑客攻击一切",
+    "summary_zh": "2026年成为AI安全灾难之年，从4月起针对AI的网络安全事件层出不穷，涉及Hugging Face、OpenAI等公司。",
+    "key_points": [
+      "2026年AI网络安全事件集中爆发",
+      "涉及多家顶级AI公司和平台的严重安全漏洞"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [
+      "openai",
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "ea7c0c461ea19cc5b9aa5a214fe5633c",
+    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2026-12-30T11:00:48+00:00",
+    "content_snippet": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [&#8230;]",
+    "title_zh": "谷歌再砍发布时热炒的Pixel AI功能",
+    "summary_zh": "谷歌宣布将移除Pixel手机上曾重点宣传的“摄影教练”AI功能，该功能旨在帮助用户拍出更好照片。",
+    "key_points": [
+      "谷歌移除Pixel 10和11手机上的AI摄影指导功能",
+      "该功能曾在产品发布时被大力宣传"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "google"
+    ],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "ecd9c5425ab019980d01de5f2e370e8a",
+    "title": "Job titles of the future: Neural implant trainer",
+    "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+    "source": "MIT Technology Review",
+    "source_zh": "MIT 科技评论",
+    "source_type": "rss",
+    "category": "研究论文",
+    "language": "en",
+    "published": "2026-12-30T10:00:00+00:00",
+    "content_snippet": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no&#8230;",
+    "title_zh": "未来职业：神经植入训练师",
+    "summary_zh": "麻省理工科技评论报道了一种新兴职业，神经植入训练师帮助像ALS患者这样的用户学习使用脑机接口设备。",
+    "key_points": [
+      "介绍了帮助患者训练使用脑机接口的新职业",
+      "该职业源于神经植入设备在医疗中的实际应用"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "e0999e923d3eb4d365858d46a0975b54",
+    "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+    "url": "https://www.qbitai.com/2026/12/520099.html",
+    "source": "量子位",
+    "source_zh": "量子位",
+    "source_type": "rss",
+    "category": "模型发布",
+    "language": "zh",
+    "published": "2026-12-30T07:52:09+00:00",
+    "content_snippet": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+    "title_zh": "小米发布通用机器人基座模型Xiaomi-Robotics-2",
+    "summary_zh": "小米发布国内首个面向真实场景、开箱即用的通用机器人基座模型，旨在推动机器人在现实世界中的应用。",
+    "key_points": [
+      "小米发布通用机器人基座模型Xiaomi-Robotics-2",
+      "该模型强调真实场景下的开箱即用能力"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
