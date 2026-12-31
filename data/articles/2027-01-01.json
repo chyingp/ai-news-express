@@ -24,5 +24,32 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "cc29d2aa4a161d6ed166cd77f8e82428",
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "行业政策",
+    "language": "en",
+    "published": "2026-12-31T18:30:00+00:00",
+    "content_snippet": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "title_zh": "AI 墓地：一份失败项目和初创公司的持续清单",
+    "summary_zh": "TechCrunch 汇总了一份未能存活的 AI 项目与公司清单，包括苹果多次推迟的 Siri AI 功能、OpenAI 混乱的超级应用发布，以及其他关停或未达预期的案例。",
+    "key_points": [
+      "苹果 Siri AI 功能因多次推迟而成为失败案例",
+      "OpenAI 超级应用发布过程混乱，未达预期",
+      "清单持续跟踪 AI 领域关停或失败的项目与公司"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [
+      "openai",
+      "apple"
+    ],
+    "processed": true,
+    "proc_version": 1
   }
 ]
