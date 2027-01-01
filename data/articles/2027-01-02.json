@@ -1,0 +1,50 @@
+[
+  {
+    "id": "406938666ecd64614f2c0e07ba33a2b6",
+    "title": "How to regain control of your feed if you’re sticking with social media",
+    "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "source": "TechCrunch AI",
+    "source_zh": "TechCrunch AI",
+    "source_type": "rss",
+    "category": "技术教程",
+    "language": "en",
+    "published": "2027-01-01T18:00:00+00:00",
+    "content_snippet": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+    "title_zh": "如果你仍在使用社交媒体，如何重获对信息流的控制权",
+    "summary_zh": "对社交媒体感到厌倦但又不打算完全放弃的用户，可以通过调整设置和工具来重新掌控自己的信息流，使其为自己服务，而非被动接受算法推荐。",
+    "key_points": [
+      "用户可通过调整设置和工具重新掌控社交媒体信息流",
+      "文章提供替代删除账户的中间路线，使算法为己所用"
+    ],
+    "importance": 2,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
+  },
+  {
+    "id": "521b6952a348880edc38a9d84888993e",
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2027-01-01T16:56:47+00:00",
+    "content_snippet": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [&#8230;]",
+    "title_zh": "Anthropic 称其“无意中”将聊天记录和位置数据发送给第三方",
+    "summary_zh": "Anthropic 承认在过去两年多时间里，无意中将 Claude 的聊天标题和位置数据发送给了第三方反欺诈平台 Sift，并表示这些数据本不该发送。",
+    "key_points": [
+      "Anthropic 无意中向第三方 Sift 发送了两年多的用户数据",
+      "泄露的数据包括 Claude 聊天标题和用户位置信息"
+    ],
+    "importance": 4,
+    "is_breaking": false,
+    "companies": [
+      "anthropic"
+    ],
+    "processed": true,
+    "proc_version": 1
+  }
+]
