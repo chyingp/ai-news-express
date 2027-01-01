@@ -46,5 +46,29 @@
     ],
     "processed": true,
     "proc_version": 1
+  },
+  {
+    "id": "2d96de29792ee5487e775275cce85480",
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "source": "The Verge AI",
+    "source_zh": "The Verge AI",
+    "source_type": "rss",
+    "category": "产品动态",
+    "language": "en",
+    "published": "2027-01-01T21:08:31+00:00",
+    "content_snippet": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]",
+    "title_zh": "Plaud 数据泄露：AI录音笔用户的私密对话或遭黑客窃取",
+    "summary_zh": "AI录音笔品牌Plaud公开承认发生数据泄露事件，黑客可能已获取用户的完整录音、转录文本及AI摘要等私密内容。此事引发对AI硬件数据安全的新一轮担忧。",
+    "key_points": [
+      "Plaud 遭黑客入侵，用户语音数据被未授权访问",
+      "泄露数据包括完整录音、转录文本和AI生成的摘要",
+      "事件凸显AI可穿戴设备在隐私与数据安全方面的风险"
+    ],
+    "importance": 3,
+    "is_breaking": false,
+    "companies": [],
+    "processed": true,
+    "proc_version": 1
   }
 ]
